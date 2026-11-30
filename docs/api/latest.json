@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-11-30T12:30:31.892Z",
+  "scraped_at": "2026-11-30T14:00:37.692Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -524,7 +524,7 @@
           "matches": [
             {
               "time": "20:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[7]คาลิเทีย",
                 "name": "คาลิเทีย",
@@ -536,10 +536,10 @@
                 "rank": "16"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "3.5",
@@ -560,7 +560,7 @@
           "matches": [
             {
               "time": "18:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[16]คูดริฟกา",
                 "name": "คูดริฟกา",
@@ -572,9 +572,9 @@
                 "rank": "4"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
-                "away": 0,
+                "text": "2 - 2",
+                "home": 2,
+                "away": 2,
                 "is_known": true
               },
               "odds": {
@@ -1451,8 +1451,8 @@
           "league_name": "อาร์เมเนีย พรีเมียร์ลีก (Armenia Premier League)",
           "matches": [
             {
-              "time": "18:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[5]ซาดารัคปัต",
                 "name": "ซาดารัคปัต",
@@ -1464,9 +1464,9 @@
                 "rank": "3"
               },
               "score": {
-                "text": "0 - 0",
+                "text": "0 - 4",
                 "home": 0,
-                "away": 0,
+                "away": 4,
                 "is_known": true
               },
               "odds": {
@@ -1567,10 +1567,10 @@
                 "rank": "8"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25",
@@ -1675,10 +1675,10 @@
                 "rank": "6"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25",
