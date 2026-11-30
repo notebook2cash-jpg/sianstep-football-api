@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-11-30T11:00:36.170Z",
+  "scraped_at": "2026-11-30T12:30:31.892Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -29,9 +29,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.5 -10",
                 "lines": [
-                  "0.5"
+                  "0.5 0.5 -10"
                 ]
               },
               "tip": {
@@ -81,9 +81,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75 0.75 -10",
+                "raw": "0.75 0.75 -10 0.75 -5",
                 "lines": [
-                  "0.75 0.75 -10"
+                  "0.75 0.75 -10 0.75 -5"
                 ]
               },
               "tip": {
@@ -136,9 +136,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25 0.5 -5 0.5 -10",
+                "raw": "0.25 0.5 -5 0.5 -10 0.5 -5",
                 "lines": [
-                  "0.25 0.5 -5 0.5 -10"
+                  "0.25 0.5 -5 0.5 -10 0.5 -5"
                 ]
               },
               "tip": {
@@ -434,9 +434,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5 0.75 -10",
+                "raw": "0.5 0.75 -10 0.5",
                 "lines": [
-                  "0.5 0.75 -10"
+                  "0.5 0.75 -10 0.5"
                 ]
               },
               "tip": {
@@ -572,10 +572,10 @@
                 "rank": "4"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.5 1.25 +10 1.5",
@@ -645,9 +645,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 เสมอ",
                 "lines": [
-                  "0.25"
+                  "0.25 เสมอ"
                 ]
               },
               "tip": {
@@ -717,9 +717,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1 1 -10",
+                "raw": "1 1 -10 1 -5",
                 "lines": [
-                  "1 1 -10"
+                  "1 1 -10 1 -5"
                 ]
               },
               "tip": {
@@ -887,9 +887,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1",
+                "raw": "1 0.75 -10",
                 "lines": [
-                  "1"
+                  "1 0.75 -10"
                 ]
               },
               "tip": {
@@ -918,9 +918,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75",
+                "raw": "0.75 0.75 -10",
                 "lines": [
-                  "0.75"
+                  "0.75 0.75 -10"
                 ]
               },
               "tip": {
@@ -954,9 +954,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.5 1.75 -5",
+                "raw": "1.5 1.75 -5 1.5",
                 "lines": [
-                  "1.5 1.75 -5"
+                  "1.5 1.75 -5 1.5"
                 ]
               },
               "tip": {
@@ -985,9 +985,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75 0.25",
+                "raw": "0.75 0.25 0.5 -10",
                 "lines": [
-                  "0.75 0.25"
+                  "0.75 0.25 0.5 -10"
                 ]
               },
               "tip": {
@@ -1083,9 +1083,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "wait",
+                "raw": "next",
                 "lines": [
-                  "wait"
+                  "next"
                 ]
               },
               "tip": {
@@ -1145,9 +1145,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.75",
                 "lines": [
-                  "0.5"
+                  "0.5 0.75"
                 ]
               },
               "tip": {
@@ -1176,9 +1176,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "wait",
+                "raw": "next",
                 "lines": [
-                  "wait"
+                  "next"
                 ]
               },
               "tip": {
@@ -1238,9 +1238,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 0.5",
                 "lines": [
-                  "0.25"
+                  "0.25 0.5"
                 ]
               },
               "tip": {
@@ -1305,9 +1305,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75",
+                "raw": "0.75 1 -10",
                 "lines": [
-                  "0.75"
+                  "0.75 1 -10"
                 ]
               },
               "tip": {
@@ -1322,8 +1322,8 @@
           "league_name": "กระชับมิตรทีมชาติ (หญิง) (WOMAN INTERNATIONAL FRIENDLY)",
           "matches": [
             {
-              "time": "16:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[135]ไซปรัส (ญ)",
                 "name": "ไซปรัส (ญ)",
@@ -1335,10 +1335,10 @@
                 "rank": "114"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "3 - 2",
+                "home": 3,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -1464,15 +1464,15 @@
                 "rank": "3"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "1 1.25",
+                "raw": "1 1.25 1",
                 "lines": [
-                  "1 1.25"
+                  "1 1.25 1"
                 ]
               },
               "tip": {
@@ -1501,9 +1501,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.75",
+                "raw": "1.75 1.75 -5",
                 "lines": [
-                  "1.75"
+                  "1.75 1.75 -5"
                 ]
               },
               "tip": {
