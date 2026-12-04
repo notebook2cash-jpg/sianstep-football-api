@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-04T08:00:35.206Z",
+  "scraped_at": "2026-12-04T09:00:33.542Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -1889,6 +1889,42 @@
           ]
         },
         {
+          "league_name": "เบลารุส คัพ (Belarus Cup)",
+          "matches": [
+            {
+              "time": "22:00",
+              "status": null,
+              "home_team": {
+                "raw": "[D1-2]ดินาโม มินส์ค",
+                "name": "ดินาโม มินส์ค",
+                "rank": "D1-2"
+              },
+              "away_team": {
+                "raw": "แม็กซ์ไลน์[D1-1]",
+                "name": "แม็กซ์ไลน์",
+                "rank": "D1-1"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.25 0",
+                "lines": [
+                  "0.25 0"
+                ]
+              },
+              "tip": {
+                "text": "",
+                "analysis": null
+              },
+              "live_channel": null
+            }
+          ]
+        },
+        {
           "league_name": "จอร์เจีย อีรอฟนูลี่ ลีก้า (Georgia Erovnuli Liga)",
           "matches": [
             {
@@ -2274,7 +2310,7 @@
             },
             {
               "time": "14:00",
-              "status": "HT",
+              "status": "FT",
               "home_team": {
                 "raw": "[70]แอลเบเนีย(ญ)",
                 "name": "แอลเบเนีย(ญ)",
@@ -2286,9 +2322,9 @@
                 "rank": "50"
               },
               "score": {
-                "text": "1 - 0",
+                "text": "1 - 1",
                 "home": 1,
-                "away": 0,
+                "away": 1,
                 "is_known": true
               },
               "odds": {
@@ -2454,6 +2490,37 @@
               },
               "tip": {
                 "text": "ทีเด็ด เซเนกัล มั่นใจ",
+                "analysis": null
+              },
+              "live_channel": null
+            },
+            {
+              "time": "23:00",
+              "status": null,
+              "home_team": {
+                "raw": "[111]แทนซาเนีย (ญ)",
+                "name": "แทนซาเนีย (ญ)",
+                "rank": "111"
+              },
+              "away_team": {
+                "raw": "เคนยา ( ญ )[128]",
+                "name": "เคนยา ( ญ )",
+                "rank": "128"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.5 0",
+                "lines": [
+                  "0.5 0"
+                ]
+              },
+              "tip": {
+                "text": "",
                 "analysis": null
               },
               "live_channel": null
@@ -2766,10 +2833,10 @@
                 "rank": "15"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1 1.25",
@@ -2797,10 +2864,10 @@
                 "rank": "13"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25 1.25 -10",
@@ -3356,8 +3423,8 @@
     }
   ],
   "total_dates": 1,
-  "total_leagues": 53,
-  "total_matches": 96,
+  "total_leagues": 54,
+  "total_matches": 98,
   "total_analysis_links": 5,
   "total_analysis_embedded": 5
 }
