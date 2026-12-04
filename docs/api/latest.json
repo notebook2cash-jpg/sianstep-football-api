@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-04T11:00:35.666Z",
+  "scraped_at": "2026-12-04T12:30:29.227Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -1911,9 +1911,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25 0",
+                "raw": "0.25",
                 "lines": [
-                  "0.25 0"
+                  "0.25"
                 ]
               },
               "tip": {
@@ -1929,7 +1929,7 @@
           "matches": [
             {
               "time": "16:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[6]ดีลา กอริ",
                 "name": "ดีลา กอริ",
@@ -1960,7 +1960,7 @@
             },
             {
               "time": "16:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[10]เอฟซี เมซัคเต้ ทคิบูลี่",
                 "name": "เอฟซี เมซัคเต้ ทคิบูลี่",
@@ -1972,8 +1972,8 @@
                 "rank": "9"
               },
               "score": {
-                "text": "1 - 1",
-                "home": 1,
+                "text": "2 - 1",
+                "home": 2,
                 "away": 1,
                 "is_known": true
               },
@@ -2135,7 +2135,7 @@
           "matches": [
             {
               "time": "16:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[1]เอฟซี โตเกียว",
                 "name": "เอฟซี โตเกียว",
@@ -2340,8 +2340,8 @@
               "live_channel": null
             },
             {
-              "time": "17:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[56]เมียนมาร์ (ญ)",
                 "name": "เมียนมาร์ (ญ)",
@@ -2384,10 +2384,10 @@
                 "rank": "60"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 2",
+                "home": 0,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -2403,7 +2403,7 @@
             },
             {
               "time": "18:35",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[19]จีน(ญ)",
                 "name": "จีน(ญ)",
@@ -2415,10 +2415,10 @@
                 "rank": "99"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "3 - 0",
+                "home": 3,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.75 +10",
@@ -2452,9 +2452,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.5",
+                "raw": "1.5 1.25 -10",
                 "lines": [
-                  "1.5"
+                  "1.5 1.25 -10"
                 ]
               },
               "tip": {
@@ -2483,9 +2483,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75 0.75 -10",
+                "raw": "0.75 0.75 -10 0.5 +10",
                 "lines": [
-                  "0.75 0.75 -10"
+                  "0.75 0.75 -10 0.5 +10"
                 ]
               },
               "tip": {
@@ -2514,13 +2514,13 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5 0",
+                "raw": "0.5",
                 "lines": [
-                  "0.5 0"
+                  "0.5"
                 ]
               },
               "tip": {
-                "text": "",
+                "text": "ทีเด็ด แทนซาเนีย มีเคลียร์",
                 "analysis": null
               },
               "live_channel": null
@@ -2545,9 +2545,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "3.5",
+                "raw": "3.5 4",
                 "lines": [
-                  "3.5"
+                  "3.5 4"
                 ]
               },
               "tip": {
@@ -2576,9 +2576,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2.75 3.75 +10",
+                "raw": "2.75 3.75 +10 4.25 +10",
                 "lines": [
-                  "2.75 3.75 +10"
+                  "2.75 3.75 +10 4.25 +10"
                 ]
               },
               "tip": {
@@ -2625,7 +2625,7 @@
           "matches": [
             {
               "time": "17:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[8]แกนด์ซาซาร์ กาแพน",
                 "name": "แกนด์ซาซาร์ กาแพน",
@@ -2637,9 +2637,9 @@
                 "rank": "5"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
-                "away": 0,
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
                 "is_known": true
               },
               "odds": {
@@ -2895,15 +2895,15 @@
                 "rank": "1"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.75",
                 "lines": [
-                  "0.5"
+                  "0.5 0.75"
                 ]
               },
               "tip": {
@@ -2926,15 +2926,15 @@
                 "rank": "5"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "1.25",
+                "raw": "1.25 1.25 -10",
                 "lines": [
-                  "1.25"
+                  "1.25 1.25 -10"
                 ]
               },
               "tip": {
@@ -3146,7 +3146,7 @@
           "matches": [
             {
               "time": "18:30",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[11]โอริสสา เอฟซี",
                 "name": "โอริสสา เอฟซี",
@@ -3158,10 +3158,10 @@
                 "rank": "3"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 2",
+                "home": 1,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75",
@@ -3267,9 +3267,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2",
+                "raw": "2 2 -10",
                 "lines": [
-                  "2"
+                  "2 2 -10"
                 ]
               },
               "tip": {
@@ -3298,9 +3298,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 เสมอ",
                 "lines": [
-                  "0.25"
+                  "0.25 เสมอ"
                 ]
               },
               "tip": {
@@ -3334,9 +3334,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1 1 +10",
+                "raw": "1 1 +10 1.25 -5",
                 "lines": [
-                  "1 1 +10"
+                  "1 1 +10 1.25 -5"
                 ]
               },
               "tip": {
@@ -3364,15 +3364,15 @@
                 "rank": "8"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "0.5 0.5 -10",
+                "raw": "0.5 0.5 -10 0.25 -5",
                 "lines": [
-                  "0.5 0.5 -10"
+                  "0.5 0.5 -10 0.25 -5"
                 ]
               },
               "tip": {
@@ -3400,10 +3400,10 @@
                 "rank": "17"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5",
