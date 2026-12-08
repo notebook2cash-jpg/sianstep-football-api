@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-08T05:00:32.698Z",
+  "scraped_at": "2026-12-08T07:00:33.949Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -69,9 +69,9 @@
                 "rank": "D1-7"
               },
               "away_team": {
-                "raw": "ซาบาห์ เอฟเค[D1-1]",
+                "raw": "ซาบาห์ เอฟเค[D1-2]",
                 "name": "ซาบาห์ เอฟเค",
-                "rank": "D1-1"
+                "rank": "D1-2"
               },
               "score": {
                 "text": "? - ?",
@@ -802,7 +802,7 @@
             },
             {
               "time": "02:00",
-              "status": "เลื่อน",
+              "status": null,
               "home_team": {
                 "raw": "[L1-2]ฮัดเดอร์ฟิลด์ ทาวน์",
                 "name": "ฮัดเดอร์ฟิลด์ ทาวน์",
@@ -833,7 +833,7 @@
             },
             {
               "time": "02:00",
-              "status": "เลื่อน",
+              "status": null,
               "home_team": {
                 "raw": "[L1-3]อ็อกซ์ฟอร์ด ยูไนเต็ด",
                 "name": "อ็อกซ์ฟอร์ด ยูไนเต็ด",
@@ -1111,6 +1111,37 @@
               },
               "tip": {
                 "text": "ทีเด็ด ซัตตั้น ยันไหว",
+                "analysis": null
+              },
+              "live_channel": null
+            },
+            {
+              "time": "02:45",
+              "status": null,
+              "home_team": {
+                "raw": "[23]สคันธอร์ป ยูไนเต็ด",
+                "name": "สคันธอร์ป ยูไนเต็ด",
+                "rank": "23"
+              },
+              "away_team": {
+                "raw": "เอเอฟซี ฟิลด์[8]",
+                "name": "เอเอฟซี ฟิลด์",
+                "rank": "8"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.25",
+                "lines": [
+                  "0.25"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ดสคันธอร์ป ชอบใจ",
                 "analysis": null
               },
               "live_channel": null
@@ -1718,9 +1749,9 @@
               "time": "02:45",
               "status": null,
               "home_team": {
-                "raw": "[6]ดาเก้นแฮม เรดบริดจ์",
+                "raw": "[7]ดาเก้นแฮม เรดบริดจ์",
                 "name": "ดาเก้นแฮม เรดบริดจ์",
-                "rank": "6"
+                "rank": "7"
               },
               "away_team": {
                 "raw": "ดอร์กกิ้ง วันเดอเรอส์เอฟซี[10]",
@@ -2074,9 +2105,9 @@
               "time": "21:00",
               "status": null,
               "home_team": {
-                "raw": "[15]อมารันเต",
+                "raw": "[16]อมารันเต",
                 "name": "อมารันเต",
-                "rank": "15"
+                "rank": "16"
               },
               "away_team": {
                 "raw": "เอวีเอส ฟุตบอล เอสเอดี[12]",
@@ -2840,7 +2871,7 @@
   ],
   "total_dates": 1,
   "total_leagues": 20,
-  "total_matches": 82,
+  "total_matches": 83,
   "total_analysis_links": 9,
   "total_analysis_embedded": 9
 }
