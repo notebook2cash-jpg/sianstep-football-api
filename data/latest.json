@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-08T07:00:33.949Z",
+  "scraped_at": "2026-12-08T08:00:33.689Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -2559,9 +2559,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "เสมอ",
+                "raw": "เสมอ -",
                 "lines": [
-                  "เสมอ"
+                  "เสมอ -"
                 ]
               },
               "tip": {
