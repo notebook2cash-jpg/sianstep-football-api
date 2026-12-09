@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-09T09:00:37.266Z",
+  "scraped_at": "2026-12-09T11:00:32.794Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -578,9 +578,9 @@
                 "rank": "21"
               },
               "away_team": {
-                "raw": "สโต๊ค ซิตี้[3]",
+                "raw": "สโต๊ค ซิตี้[4]",
                 "name": "สโต๊ค ซิตี้",
-                "rank": "3"
+                "rank": "4"
               },
               "score": {
                 "text": "? - ?",
@@ -609,9 +609,9 @@
                 "rank": "23"
               },
               "away_team": {
-                "raw": "พอร์ทสมัธ[13]",
+                "raw": "พอร์ทสมัธ[15]",
                 "name": "พอร์ทสมัธ",
-                "rank": "13"
+                "rank": "15"
               },
               "score": {
                 "text": "? - ?",
@@ -913,14 +913,14 @@
               "time": "02:45",
               "status": null,
               "home_team": {
-                "raw": "[5]เยโอวิล ทาวน์",
+                "raw": "[6]เยโอวิล ทาวน์",
                 "name": "เยโอวิล ทาวน์",
-                "rank": "5"
+                "rank": "6"
               },
               "away_team": {
-                "raw": "วีลด์สโตน เอฟซี[18]",
+                "raw": "วีลด์สโตน เอฟซี[19]",
                 "name": "วีลด์สโตน เอฟซี",
-                "rank": "18"
+                "rank": "19"
               },
               "score": {
                 "text": "? - ?",
@@ -1042,14 +1042,14 @@
               "time": "01:00",
               "status": null,
               "home_team": {
-                "raw": "[13]เวโรน่า",
+                "raw": "[14]เวโรน่า",
                 "name": "เวโรน่า",
-                "rank": "13"
+                "rank": "14"
               },
               "away_team": {
-                "raw": "อเวลลิโน่[5]",
+                "raw": "อเวลลิโน่[6]",
                 "name": "อเวลลิโน่",
-                "rank": "5"
+                "rank": "6"
               },
               "score": {
                 "text": "? - ?",
@@ -1078,9 +1078,9 @@
                 "rank": "1"
               },
               "away_team": {
-                "raw": "เครโมเนเซ่[10]",
+                "raw": "เครโมเนเซ่[12]",
                 "name": "เครโมเนเซ่",
-                "rank": "10"
+                "rank": "12"
               },
               "score": {
                 "text": "? - ?",
@@ -1109,9 +1109,9 @@
                 "rank": "17"
               },
               "away_team": {
-                "raw": "เชเซน่า[8]",
+                "raw": "เชเซน่า[9]",
                 "name": "เชเซน่า",
-                "rank": "8"
+                "rank": "9"
               },
               "score": {
                 "text": "? - ?",
@@ -1140,9 +1140,9 @@
                 "rank": "20"
               },
               "away_team": {
-                "raw": "ซุดติโรล อัลโต้[11]",
+                "raw": "ซุดติโรล อัลโต้[13]",
                 "name": "ซุดติโรล อัลโต้",
-                "rank": "11"
+                "rank": "13"
               },
               "score": {
                 "text": "? - ?",
@@ -1298,7 +1298,7 @@
           "matches": [
             {
               "time": "00:30",
-              "status": "ยุติ",
+              "status": null,
               "home_team": {
                 "raw": "[3]อามาซูลู",
                 "name": "อามาซูลู",
@@ -1310,10 +1310,10 @@
                 "rank": "4"
               },
               "score": {
-                "text": "0 - 2",
-                "home": 0,
-                "away": 2,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.5",
@@ -1532,9 +1532,9 @@
                 "rank": "2"
               },
               "away_team": {
-                "raw": "เอล มาสรี่[8]",
+                "raw": "เอล มาสรี่[9]",
                 "name": "เอล มาสรี่",
-                "rank": "8"
+                "rank": "9"
               },
               "score": {
                 "text": "? - ?",
@@ -1558,9 +1558,9 @@
               "time": "01:00",
               "status": null,
               "home_team": {
-                "raw": "[7]ฟิวเจอร์ เอฟซี",
+                "raw": "[8]ฟิวเจอร์ เอฟซี",
                 "name": "ฟิวเจอร์ เอฟซี",
-                "rank": "7"
+                "rank": "8"
               },
               "away_team": {
                 "raw": "โอลิมปิกเอล เควนาร์[17]",
@@ -1604,10 +1604,10 @@
                 "rank": "D1-10"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -1635,10 +1635,10 @@
                 "rank": "D1-17"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75",
@@ -1666,10 +1666,10 @@
                 "rank": "D1-1"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25 1",
@@ -1697,10 +1697,10 @@
                 "rank": "D1-9"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75",
@@ -1728,10 +1728,10 @@
                 "rank": "D1-15"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 0.75 -10",
@@ -1759,10 +1759,10 @@
                 "rank": "D1-5"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 0.5 -10",
@@ -1790,10 +1790,10 @@
                 "rank": "D1-6"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.25",
@@ -1821,10 +1821,10 @@
                 "rank": "D1-16"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 1",
@@ -1857,10 +1857,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -1952,8 +1952,8 @@
           "league_name": "อินโดนีเซีย ซูเปอร์ลีก (Indonesia Liga 1)",
           "matches": [
             {
-              "time": "15:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[8]อเรม่า มาลัง",
                 "name": "อเรม่า มาลัง",
@@ -1965,10 +1965,10 @@
                 "rank": "7"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 3",
+                "home": 0,
+                "away": 3,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -1983,8 +1983,8 @@
               "live_channel": null
             },
             {
-              "time": "15:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[16]พีเอสไอเอ็ม ยอคยาการ์ต้า",
                 "name": "พีเอสไอเอ็ม ยอคยาการ์ต้า",
@@ -1996,10 +1996,10 @@
                 "rank": "17"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 1",
+                "home": 2,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25",
@@ -2017,9 +2017,9 @@
               "time": "19:00",
               "status": null,
               "home_team": {
-                "raw": "[13]เปอร์เซบายา สุราบายา",
+                "raw": "[14]เปอร์เซบายา สุราบายา",
                 "name": "เปอร์เซบายา สุราบายา",
-                "rank": "13"
+                "rank": "14"
               },
               "away_team": {
                 "raw": "เดวา ยูไนเต็ด เอฟซี[4]",
@@ -2053,9 +2053,9 @@
                 "rank": "10"
               },
               "away_team": {
-                "raw": "ครุฑยักษา[14]",
+                "raw": "ครุฑยักษา[15]",
                 "name": "ครุฑยักษา",
-                "rank": "14"
+                "rank": "15"
               },
               "score": {
                 "text": "? - ?",
@@ -2310,6 +2310,42 @@
           ]
         },
         {
+          "league_name": "เม็กซิโก พรีเมียร่า ดิวิชั่น (Mexico Primera Division)",
+          "matches": [
+            {
+              "time": "07:00",
+              "status": null,
+              "home_team": {
+                "raw": "[C-2]ครูซ อาซูล",
+                "name": "ครูซ อาซูล",
+                "rank": "C-2"
+              },
+              "away_team": {
+                "raw": "ชีวาส กัวดาลาจาร่า[C-1]",
+                "name": "ชีวาส กัวดาลาจาร่า",
+                "rank": "C-1"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.25",
+                "lines": [
+                  "0.25"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด ชีวาส กวาดชัย",
+                "analysis": null
+              },
+              "live_channel": null
+            }
+          ]
+        },
+        {
           "league_name": "ไทย ลีก คัพ (Thai League Cup 2026-2027) รอบ8ทีมสุดท้าย",
           "matches": [
             {
@@ -2535,8 +2571,8 @@
     }
   ],
   "total_dates": 1,
-  "total_leagues": 24,
-  "total_matches": 71,
+  "total_leagues": 25,
+  "total_matches": 72,
   "total_analysis_links": 10,
   "total_analysis_embedded": 10
 }
