@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-09T12:30:30.203Z",
+  "scraped_at": "2026-12-09T14:00:42.989Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -748,9 +748,9 @@
                 "rank": "1"
               },
               "score": {
-                "text": "1 - 1",
+                "text": "1 - 2",
                 "home": 1,
-                "away": 1,
+                "away": 2,
                 "is_known": true
               },
               "odds": {
@@ -820,8 +820,8 @@
                 "rank": "D1-9"
               },
               "score": {
-                "text": "1 - 0",
-                "home": 1,
+                "text": "3 - 0",
+                "home": 3,
                 "away": 0,
                 "is_known": true
               },
@@ -1654,7 +1654,7 @@
             },
             {
               "time": "17:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[D2-4]โยโกฮามา เอฟซี",
                 "name": "โยโกฮามา เอฟซี",
@@ -2015,7 +2015,7 @@
             },
             {
               "time": "19:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[14]เปอร์เซบายา สุราบายา",
                 "name": "เปอร์เซบายา สุราบายา",
@@ -2058,8 +2058,8 @@
                 "rank": "15"
               },
               "score": {
-                "text": "1 - 0",
-                "home": 1,
+                "text": "2 - 0",
+                "home": 2,
                 "away": 0,
                 "is_known": true
               },
@@ -2082,7 +2082,7 @@
           "matches": [
             {
               "time": "18:30",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[11]โอริสสา เอฟซี",
                 "name": "โอริสสา เอฟซี",
@@ -2149,7 +2149,7 @@
           "matches": [
             {
               "time": "18:30",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[D1-2]แทมปิเนส โรเวอร์ส",
                 "name": "แทมปิเนส โรเวอร์ส",
@@ -2161,9 +2161,9 @@
                 "rank": "D1-10"
               },
               "score": {
-                "text": "0 - 0",
+                "text": "0 - 1",
                 "home": 0,
-                "away": 0,
+                "away": 1,
                 "is_known": true
               },
               "odds": {
@@ -2180,7 +2180,7 @@
             },
             {
               "time": "18:30",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[SL-4]กูชิง เอฟเค",
                 "name": "กูชิง เอฟเค",
@@ -2223,8 +2223,8 @@
                 "rank": null
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
+                "text": "1 - 0",
+                "home": 1,
                 "away": 0,
                 "is_known": true
               },
@@ -2362,9 +2362,9 @@
                 "rank": "PR-3"
               },
               "score": {
-                "text": "0 - 2",
+                "text": "0 - 4",
                 "home": 0,
-                "away": 2,
+                "away": 4,
                 "is_known": true
               },
               "odds": {
@@ -2443,7 +2443,7 @@
             },
             {
               "time": "18:30",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[L2-7]นครปฐม เอฟซี",
                 "name": "นครปฐม เอฟซี",
@@ -2455,9 +2455,9 @@
                 "rank": "PR-5"
               },
               "score": {
-                "text": "0 - 0",
+                "text": "0 - 2",
                 "home": 0,
-                "away": 0,
+                "away": 2,
                 "is_known": true
               },
               "odds": {
@@ -2474,7 +2474,7 @@
             },
             {
               "time": "18:30",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[L2-3]หนองบัวลําภู",
                 "name": "หนองบัวลําภู",
@@ -2505,7 +2505,7 @@
             },
             {
               "time": "19:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[L2-4]เมืองทอง ยูไนเต็ด",
                 "name": "เมืองทอง ยูไนเต็ด",
@@ -2517,8 +2517,8 @@
                 "rank": "PR-9"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
+                "text": "1 - 0",
+                "home": 1,
                 "away": 0,
                 "is_known": true
               },
