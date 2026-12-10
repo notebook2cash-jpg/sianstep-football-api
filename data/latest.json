@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-10T09:00:36.243Z",
+  "scraped_at": "2026-12-10T11:00:41.491Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -2073,9 +2073,9 @@
                 "rank": "PR-7"
               },
               "score": {
-                "text": "3 - 0",
+                "text": "3 - 1",
                 "home": 3,
-                "away": 0,
+                "away": 1,
                 "is_known": true
               },
               "odds": {
