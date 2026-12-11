@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-11T08:00:32.257Z",
+  "scraped_at": "2026-12-11T09:00:36.007Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -1674,10 +1674,10 @@
                 "rank": "3"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 เสมอ",
@@ -2192,13 +2192,49 @@
               "live_channel": null
             }
           ]
+        },
+        {
+          "league_name": "กระชับมิตรสโมสร (Club Friendly)",
+          "matches": [
+            {
+              "time": "17:00",
+              "status": null,
+              "home_team": {
+                "raw": "[D2-6]เอฟเค กราฟฟิน วลาซิม",
+                "name": "เอฟเค กราฟฟิน วลาซิม",
+                "rank": "D2-6"
+              },
+              "away_team": {
+                "raw": "ดูก้า ปรากซ์[D2-3]",
+                "name": "ดูก้า ปรากซ์",
+                "rank": "D2-3"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "เสมอ 0 0.25 0",
+                "lines": [
+                  "เสมอ 0 0.25 0"
+                ]
+              },
+              "tip": {
+                "text": "",
+                "analysis": null
+              },
+              "live_channel": null
+            }
+          ]
         }
       ]
     }
   ],
   "total_dates": 1,
-  "total_leagues": 33,
-  "total_matches": 62,
+  "total_leagues": 34,
+  "total_matches": 63,
   "total_analysis_links": 5,
   "total_analysis_embedded": 5
 }
