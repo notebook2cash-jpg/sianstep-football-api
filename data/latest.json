@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-12T09:00:30.941Z",
+  "scraped_at": "2026-12-12T11:00:33.496Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -3113,8 +3113,8 @@
                 "rank": "11"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
+                "text": "1 - 0",
+                "home": 1,
                 "away": 0,
                 "is_known": true
               },
@@ -3198,8 +3198,8 @@
               "live_channel": null
             },
             {
-              "time": "14:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[18]กัมบะ โอซาก้า",
                 "name": "กัมบะ โอซาก้า",
