@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-14T12:30:32.064Z",
+  "scraped_at": "2026-12-14T14:00:38.918Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -1685,7 +1685,7 @@
           "matches": [
             {
               "time": "17:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[11]เอฟเค แวน",
                 "name": "เอฟเค แวน",
@@ -1715,8 +1715,8 @@
               "live_channel": null
             },
             {
-              "time": "18:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[3]อารารัต",
                 "name": "อารารัต",
@@ -1850,7 +1850,7 @@
             },
             {
               "time": "19:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[7]เปอร์ซิบ บันดุง",
                 "name": "เปอร์ซิบ บันดุง",
@@ -1862,9 +1862,9 @@
                 "rank": "17"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
-                "away": 0,
+                "text": "2 - 2",
+                "home": 2,
+                "away": 2,
                 "is_known": true
               },
               "odds": {
@@ -1881,7 +1881,7 @@
             },
             {
               "time": "19:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[13]เปอร์ซิค เคดีรี่",
                 "name": "เปอร์ซิค เคดีรี่",
@@ -1893,8 +1893,8 @@
                 "rank": "18"
               },
               "score": {
-                "text": "1 - 0",
-                "home": 1,
+                "text": "3 - 0",
+                "home": 3,
                 "away": 0,
                 "is_known": true
               },
@@ -1989,7 +1989,7 @@
           "matches": [
             {
               "time": "19:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[17]โปลิศ เทโร เอฟซี",
                 "name": "โปลิศ เทโร เอฟซี",
