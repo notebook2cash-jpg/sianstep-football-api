@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-15T08:00:31.207Z",
+  "scraped_at": "2026-12-15T09:00:32.843Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -959,10 +959,10 @@
                 "rank": "4"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.25 -10 0.25 -5",
@@ -1184,7 +1184,7 @@
           "matches": [
             {
               "time": "15:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[L3NE-2]อุดร บันจันทน์ ยูไนเต็ด",
                 "name": "อุดร บันจันทน์ ยูไนเต็ด",
@@ -1196,10 +1196,10 @@
                 "rank": "L3N-2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ 0.25",
