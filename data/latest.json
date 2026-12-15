@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-15T07:00:32.262Z",
+  "scraped_at": "2026-12-15T08:00:31.207Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -86,9 +86,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.25",
+                "raw": "1.25 1.5 -5",
                 "lines": [
-                  "1.25"
+                  "1.25 1.5 -5"
                 ]
               },
               "tip": {
@@ -117,9 +117,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.25 -10 0.25 -5",
                 "lines": [
-                  "0.5"
+                  "0.5 0.25 -10 0.25 -5"
                 ]
               },
               "tip": {
@@ -148,9 +148,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2.5",
+                "raw": "2.5 2.75 -10",
                 "lines": [
-                  "2.5"
+                  "2.5 2.75 -10"
                 ]
               },
               "tip": {
@@ -202,9 +202,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1",
+                "raw": "1 1 -5",
                 "lines": [
-                  "1"
+                  "1 1 -5"
                 ]
               },
               "tip": {
@@ -233,9 +233,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1",
+                "raw": "1 1.25 1.5 -5",
                 "lines": [
-                  "1"
+                  "1 1.25 1.5 -5"
                 ]
               },
               "tip": {
@@ -253,9 +253,9 @@
               "time": "03:00",
               "status": null,
               "home_team": {
-                "raw": "[D1-9]โบโลญญ่า",
+                "raw": "[D1-8]โบโลญญ่า",
                 "name": "โบโลญญ่า",
-                "rank": "D1-9"
+                "rank": "D1-8"
               },
               "away_team": {
                 "raw": "ปาแลร์โม่[D2-1]",
@@ -269,9 +269,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1",
+                "raw": "1 1 -5 0.75",
                 "lines": [
-                  "1"
+                  "1 1 -5 0.75"
                 ]
               },
               "tip": {
@@ -393,9 +393,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 0.25 -10",
                 "lines": [
-                  "0.25"
+                  "0.25 0.25 -10"
                 ]
               },
               "tip": {
@@ -455,9 +455,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 0.25 -5",
                 "lines": [
-                  "0.25"
+                  "0.25 0.25 -5"
                 ]
               },
               "tip": {
@@ -491,9 +491,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.25 -10",
                 "lines": [
-                  "0.5"
+                  "0.5 0.25 -10"
                 ]
               },
               "tip": {
@@ -545,7 +545,7 @@
           "matches": [
             {
               "time": "02:45",
-              "status": "ยุติ",
+              "status": null,
               "home_team": {
                 "raw": "[13]เวสตัน ซูปเปอร์ มารี",
                 "name": "เวสตัน ซูปเปอร์ มารี",
@@ -557,15 +557,15 @@
                 "rank": "5"
               },
               "score": {
-                "text": "0 - 1",
-                "home": 0,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 เสมอ",
                 "lines": [
-                  "0.25"
+                  "0.25 เสมอ"
                 ]
               },
               "tip": {
@@ -594,13 +594,80 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1",
+                "raw": "1 1 -10",
                 "lines": [
-                  "1"
+                  "1 1 -10"
                 ]
               },
               "tip": {
                 "text": "ทีเด็ด ทอร์คีย์ มีชัย",
+                "analysis": null
+              },
+              "live_channel": null
+            },
+            {
+              "time": "02:45",
+              "status": null,
+              "home_team": {
+                "raw": "[9]ซอลส์บิวรี่ เอฟซี",
+                "name": "ซอลส์บิวรี่ เอฟซี",
+                "rank": "9"
+              },
+              "away_team": {
+                "raw": "ดอร์กกิ้ง วันเดอเรอส์เอฟซี[6]",
+                "name": "ดอร์กกิ้ง วันเดอเรอส์เอฟซี",
+                "rank": "6"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.25 0.25 -5",
+                "lines": [
+                  "0.25 0.25 -5"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด ดอร์กกิ้ง บุกยิงชัย",
+                "analysis": null
+              },
+              "live_channel": null
+            }
+          ]
+        },
+        {
+          "league_name": "โปรตุเกส ดิวิชั่น2 (Portugal Liga de Honora)",
+          "matches": [
+            {
+              "time": "22:30",
+              "status": null,
+              "home_team": {
+                "raw": "[15]จีดี ชาเวซ",
+                "name": "จีดี ชาเวซ",
+                "rank": "15"
+              },
+              "away_team": {
+                "raw": "ปอร์โต้ บี[18]",
+                "name": "ปอร์โต้ บี",
+                "rank": "18"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.5",
+                "lines": [
+                  "0.5"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด ชาเวซ เผด็จศึก",
                 "analysis": null
               },
               "live_channel": null
@@ -648,7 +715,7 @@
           "matches": [
             {
               "time": "02:45",
-              "status": "ยุติ",
+              "status": null,
               "home_team": {
                 "raw": "[6]โคฟ เรนเจอร์",
                 "name": "โคฟ เรนเจอร์",
@@ -660,10 +727,10 @@
                 "rank": "3"
               },
               "score": {
-                "text": "0 - 1",
-                "home": 0,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.5",
@@ -702,9 +769,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75",
+                "raw": "0.75 0.75 -5 0.5",
                 "lines": [
-                  "0.75"
+                  "0.75 0.75 -5 0.5"
                 ]
               },
               "tip": {
@@ -769,9 +836,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.25 0.25 -10",
                 "lines": [
-                  "0.5"
+                  "0.5 0.25 0.25 -10"
                 ]
               },
               "tip": {
@@ -800,9 +867,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1",
+                "raw": "1 1 -10 1 -5",
                 "lines": [
-                  "1"
+                  "1 1 -10 1 -5"
                 ]
               },
               "tip": {
@@ -831,9 +898,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "เสมอ",
+                "raw": "เสมอ 0.25 -10",
                 "lines": [
-                  "เสมอ"
+                  "เสมอ 0.25 -10"
                 ]
               },
               "tip": {
@@ -862,9 +929,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.5 -10 0.5",
                 "lines": [
-                  "0.5"
+                  "0.5 0.5 -10 0.5"
                 ]
               },
               "tip": {
@@ -898,9 +965,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5 0.25 -10",
+                "raw": "0.5 0.25 -10 0.25 -5",
                 "lines": [
-                  "0.5 0.25 -10"
+                  "0.5 0.25 -10 0.25 -5"
                 ]
               },
               "tip": {
@@ -965,9 +1032,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "เสมอ",
+                "raw": "เสมอ 0.25 -5 เสมอ",
                 "lines": [
-                  "เสมอ"
+                  "เสมอ 0.25 -5 เสมอ"
                 ]
               },
               "tip": {
@@ -985,9 +1052,9 @@
                 "rank": "16"
               },
               "away_team": {
-                "raw": "เอล-เอติฮัด อเล็กซานเดรีย[5]",
+                "raw": "เอล-เอติฮัด อเล็กซานเดรีย[6]",
                 "name": "เอล-เอติฮัด อเล็กซานเดรีย",
-                "rank": "5"
+                "rank": "6"
               },
               "score": {
                 "text": "? - ?",
@@ -1032,9 +1099,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.5 1.5 -5",
+                "raw": "1.5 1.5 -5 1.5 -10",
                 "lines": [
-                  "1.5 1.5 -5"
+                  "1.5 1.5 -5 1.5 -10"
                 ]
               },
               "tip": {
@@ -1044,7 +1111,7 @@
               "live_channel": null
             },
             {
-              "time": "00:30",
+              "time": "00:00",
               "status": null,
               "home_team": {
                 "raw": "[4]อัล อาห์ลี",
@@ -1063,9 +1130,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.5",
+                "raw": "1.5 1.5 -10 1.5 -5",
                 "lines": [
-                  "1.5"
+                  "1.5 1.5 -10 1.5 -5"
                 ]
               },
               "tip": {
@@ -1099,9 +1166,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75 0.5 -10",
+                "raw": "0.75 0.5 -10 0.5 -5",
                 "lines": [
-                  "0.75 0.5 -10"
+                  "0.75 0.5 -10 0.5 -5"
                 ]
               },
               "tip": {
@@ -1135,9 +1202,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "เสมอ",
+                "raw": "เสมอ 0.25",
                 "lines": [
-                  "เสมอ"
+                  "เสมอ 0.25"
                 ]
               },
               "tip": {
@@ -1166,9 +1233,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "wait",
+                "raw": "1.5",
                 "lines": [
-                  "wait"
+                  "1.5"
                 ]
               },
               "tip": {
@@ -1259,9 +1326,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "wait",
+                "raw": "2.5",
                 "lines": [
-                  "wait"
+                  "2.5"
                 ]
               },
               "tip": {
@@ -1383,9 +1450,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "wait",
+                "raw": "3.5",
                 "lines": [
-                  "wait"
+                  "3.5"
                 ]
               },
               "tip": {
@@ -1414,9 +1481,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2",
+                "raw": "2 2.75",
                 "lines": [
-                  "2"
+                  "2 2.75"
                 ]
               },
               "tip": {
@@ -1462,8 +1529,8 @@
     }
   ],
   "total_dates": 1,
-  "total_leagues": 17,
-  "total_matches": 42,
+  "total_leagues": 18,
+  "total_matches": 44,
   "total_analysis_links": 3,
   "total_analysis_embedded": 3
 }
