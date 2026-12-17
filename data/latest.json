@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-17T07:00:31.801Z",
+  "scraped_at": "2026-12-17T08:00:51.363Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -29,9 +29,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.75 1.75 -10",
+                "raw": "1.75 1.75 -10 1.5",
                 "lines": [
-                  "1.75 1.75 -10"
+                  "1.75 1.75 -10 1.5"
                 ]
               },
               "tip": {
@@ -87,9 +87,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 0.5 -5",
                 "lines": [
-                  "0.25"
+                  "0.25 0.5 -5"
                 ]
               },
               "tip": {
@@ -149,9 +149,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "3.25",
+                "raw": "3.25 3.25 +10",
                 "lines": [
-                  "3.25"
+                  "3.25 3.25 +10"
                 ]
               },
               "tip": {
@@ -200,9 +200,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.75",
                 "lines": [
-                  "0.5"
+                  "0.5 0.75"
                 ]
               },
               "tip": {
@@ -340,9 +340,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2",
+                "raw": "2 -",
                 "lines": [
-                  "2"
+                  "2 -"
                 ]
               },
               "tip": {
@@ -444,9 +444,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "3.25 3.25 +10",
+                "raw": "3.25 3.25 +10 -",
                 "lines": [
-                  "3.25 3.25 +10"
+                  "3.25 3.25 +10 -"
                 ]
               },
               "tip": {
@@ -557,9 +557,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25 เสมอ",
+                "raw": "0.25 เสมอ -",
                 "lines": [
-                  "0.25 เสมอ"
+                  "0.25 เสมอ -"
                 ]
               },
               "tip": {
@@ -1184,6 +1184,42 @@
           ]
         },
         {
+          "league_name": "กระชับมิตร ยู18 (INTERNATIONAL FRIENDLY U-18)",
+          "matches": [
+            {
+              "time": "16:30",
+              "status": null,
+              "home_team": {
+                "raw": "ญี่ปุ่น (ยู 18)",
+                "name": "ญี่ปุ่น (ยู 18)",
+                "rank": null
+              },
+              "away_team": {
+                "raw": "เกาหลีใต้(ยู18)",
+                "name": "เกาหลีใต้(ยู18)",
+                "rank": null
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "wait",
+                "lines": [
+                  "wait"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด ญี่ปุ่น น่าลุ้น",
+                "analysis": null
+              },
+              "live_channel": null
+            }
+          ]
+        },
+        {
           "league_name": "อิหร่าน พรีเมียร์ลีก (Iran Pro League)",
           "matches": [
             {
@@ -1218,7 +1254,7 @@
               "live_channel": null
             },
             {
-              "time": "18:30",
+              "time": "20:00",
               "status": null,
               "home_team": {
                 "raw": "[16]บาดราน เอฟซี",
@@ -1304,9 +1340,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25 0.5",
+                "raw": "0.25 0.5 0.75",
                 "lines": [
-                  "0.25 0.5"
+                  "0.25 0.5 0.75"
                 ]
               },
               "tip": {
@@ -1335,9 +1371,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2",
+                "raw": "2 2 -10",
                 "lines": [
-                  "2"
+                  "2 2 -10"
                 ]
               },
               "tip": {
@@ -1505,9 +1541,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2",
+                "raw": "2 2.5 -10",
                 "lines": [
-                  "2"
+                  "2 2.5 -10"
                 ]
               },
               "tip": {
@@ -1536,9 +1572,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75",
+                "raw": "0.75 0.5 -10",
                 "lines": [
-                  "0.75"
+                  "0.75 0.5 -10"
                 ]
               },
               "tip": {
@@ -1577,6 +1613,42 @@
                 "analysis": null
               },
               "live_channel": "True Premier Football 5 (605)"
+            }
+          ]
+        },
+        {
+          "league_name": "กระชับมิตรสโมสร (Club Friendly)",
+          "matches": [
+            {
+              "time": "23:00",
+              "status": null,
+              "home_team": {
+                "raw": "[D1-4]อัล ชามาล",
+                "name": "อัล ชามาล",
+                "rank": "D1-4"
+              },
+              "away_team": {
+                "raw": "อัล อาห์ลี ดูไบ[LP-3]",
+                "name": "อัล อาห์ลี ดูไบ",
+                "rank": "LP-3"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.25",
+                "lines": [
+                  "0.25"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด อัล อาห์ลี มีชัย",
+                "analysis": null
+              },
+              "live_channel": null
             }
           ]
         },
@@ -1682,8 +1754,8 @@
     }
   ],
   "total_dates": 1,
-  "total_leagues": 16,
-  "total_matches": 46,
+  "total_leagues": 18,
+  "total_matches": 48,
   "total_analysis_links": 8,
   "total_analysis_embedded": 8
 }
