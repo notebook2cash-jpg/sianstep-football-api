@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-17T13:52:50.676Z",
+  "scraped_at": "2026-12-17T14:00:50.953Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -1267,8 +1267,8 @@
                 "rank": "18"
               },
               "score": {
-                "text": "1 - 0",
-                "home": 1,
+                "text": "2 - 0",
+                "home": 2,
                 "away": 0,
                 "is_known": true
               },
