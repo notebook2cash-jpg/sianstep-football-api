@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-16T17:39:42.129Z",
+  "scraped_at": "2026-12-17T01:00:31.271Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -929,7 +929,7 @@
                 ]
               },
               "tip": {
-                "text": "",
+                "text": "ทีเด็ด เลช พอซนาน ยิ้มหวาน",
                 "analysis": null
               },
               "live_channel": null
@@ -1116,7 +1116,7 @@
           "matches": [
             {
               "time": "21:00",
-              "status": "เลื่อน",
+              "status": null,
               "home_team": {
                 "raw": "[11]มาร์ดิน บีบี",
                 "name": "มาร์ดิน บีบี",
@@ -1268,9 +1268,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "wait",
+                "raw": "1.25",
                 "lines": [
-                  "wait"
+                  "1.25"
                 ]
               },
               "tip": {
@@ -1386,9 +1386,9 @@
               "time": "23:00",
               "status": null,
               "home_team": {
-                "raw": "[1]อัล ฮิลาล",
+                "raw": "[2]อัล ฮิลาล",
                 "name": "อัล ฮิลาล",
-                "rank": "1"
+                "rank": "2"
               },
               "away_team": {
                 "raw": "แอ๊บฮา[18]",
@@ -1458,9 +1458,9 @@
                 "rank": "1"
               },
               "away_team": {
-                "raw": "อีสต์ เบงกอล[8]",
+                "raw": "อีสต์ เบงกอล[9]",
                 "name": "อีสต์ เบงกอล",
-                "rank": "8"
+                "rank": "9"
               },
               "score": {
                 "text": "? - ?",
@@ -1603,9 +1603,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "wait",
+                "raw": "0.5",
                 "lines": [
-                  "wait"
+                  "0.5"
                 ]
               },
               "tip": {
@@ -1634,9 +1634,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "wait",
+                "raw": "0.5",
                 "lines": [
-                  "wait"
+                  "0.5"
                 ]
               },
               "tip": {
@@ -1665,9 +1665,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "wait",
+                "raw": "0.75",
                 "lines": [
-                  "wait"
+                  "0.75"
                 ]
               },
               "tip": {
