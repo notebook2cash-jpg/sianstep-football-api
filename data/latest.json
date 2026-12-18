@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-18T14:00:39.132Z",
+  "scraped_at": "2026-12-18T18:29:29.745Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -386,10 +386,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.5 -5",
@@ -1763,10 +1763,10 @@
                 "rank": "10"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 1",
+                "home": 2,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.75",
@@ -2379,8 +2379,8 @@
               "live_channel": null
             },
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[14]เอสเตกัล คูซสถาน",
                 "name": "เอสเตกัล คูซสถาน",
@@ -2411,7 +2411,7 @@
             },
             {
               "time": "19:45",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[2]เอสเตกฮลัล",
                 "name": "เอสเตกฮลัล",
@@ -2576,7 +2576,7 @@
           "matches": [
             {
               "time": "20:00",
-              "status": "HT",
+              "status": "FT",
               "home_team": {
                 "raw": "[11]อัล คาลีจ",
                 "name": "อัล คาลีจ",
@@ -2588,9 +2588,9 @@
                 "rank": "10"
               },
               "score": {
-                "text": "0 - 3",
-                "home": 0,
-                "away": 3,
+                "text": "1 - 5",
+                "home": 1,
+                "away": 5,
                 "is_known": true
               },
               "odds": {
@@ -2619,10 +2619,10 @@
                 "rank": "13"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.5 -5 0.25",
@@ -2674,7 +2674,7 @@
             },
             {
               "time": "20:00",
-              "status": "HT",
+              "status": "FT",
               "home_team": {
                 "raw": "[7]อิมิเกรเซ่น เอฟซี",
                 "name": "อิมิเกรเซ่น เอฟซี",
@@ -2686,9 +2686,9 @@
                 "rank": "3"
               },
               "score": {
-                "text": "2 - 0",
-                "home": 2,
-                "away": 0,
+                "text": "3 - 1",
+                "home": 3,
+                "away": 1,
                 "is_known": true
               },
               "odds": {
