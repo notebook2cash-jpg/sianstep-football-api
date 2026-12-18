@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-18T13:29:09.215Z",
+  "scraped_at": "2026-12-18T14:00:39.132Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -699,7 +699,7 @@
           "matches": [
             {
               "time": "19:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[11]ฮาโปเอล เยรูซาเลม",
                 "name": "ฮาโปเอล เยรูซาเลม",
@@ -2318,7 +2318,7 @@
           "matches": [
             {
               "time": "18:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[9]ชาดอร์มาลู อาร์ดาคาน",
                 "name": "ชาดอร์มาลู อาร์ดาคาน",
@@ -2330,9 +2330,9 @@
                 "rank": "13"
               },
               "score": {
-                "text": "2 - 1",
+                "text": "2 - 2",
                 "home": 2,
-                "away": 1,
+                "away": 2,
                 "is_known": true
               },
               "odds": {
@@ -2349,7 +2349,7 @@
             },
             {
               "time": "18:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[10]เคย์บาร์ คอร์รามาบาด",
                 "name": "เคย์บาร์ คอร์รามาบาด",
@@ -2361,9 +2361,9 @@
                 "rank": "17"
               },
               "score": {
-                "text": "1 - 1",
-                "home": 1,
-                "away": 1,
+                "text": "3 - 2",
+                "home": 3,
+                "away": 2,
                 "is_known": true
               },
               "odds": {
@@ -2392,9 +2392,9 @@
                 "rank": "5"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
-                "away": 0,
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
                 "is_known": true
               },
               "odds": {
@@ -2508,8 +2508,8 @@
               "live_channel": null
             },
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[3]เปอร์ซิต้า ตันเกอรัง",
                 "name": "เปอร์ซิต้า ตันเกอรัง",
@@ -2540,7 +2540,7 @@
             },
             {
               "time": "19:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[7]บาหลี ยูไนเต็ด",
                 "name": "บาหลี ยูไนเต็ด",
@@ -2552,9 +2552,9 @@
                 "rank": "15"
               },
               "score": {
-                "text": "3 - 0",
+                "text": "3 - 2",
                 "home": 3,
-                "away": 0,
+                "away": 2,
                 "is_known": true
               },
               "odds": {
@@ -2576,7 +2576,7 @@
           "matches": [
             {
               "time": "20:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[11]อัล คาลีจ",
                 "name": "อัล คาลีจ",
@@ -2588,9 +2588,9 @@
                 "rank": "10"
               },
               "score": {
-                "text": "0 - 1",
+                "text": "0 - 3",
                 "home": 0,
-                "away": 1,
+                "away": 3,
                 "is_known": true
               },
               "odds": {
@@ -2674,7 +2674,7 @@
             },
             {
               "time": "20:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[7]อิมิเกรเซ่น เอฟซี",
                 "name": "อิมิเกรเซ่น เอฟซี",
@@ -2686,8 +2686,8 @@
                 "rank": "3"
               },
               "score": {
-                "text": "1 - 0",
-                "home": 1,
+                "text": "2 - 0",
+                "home": 2,
                 "away": 0,
                 "is_known": true
               },
