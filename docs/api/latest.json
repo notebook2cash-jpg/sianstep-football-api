@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-18T07:00:36.611Z",
+  "scraped_at": "2026-12-18T08:00:37.426Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -688,6 +688,42 @@
               },
               "tip": {
                 "text": "ทีเด็ด ฟลินท์ กินนิ่ม",
+                "analysis": null
+              },
+              "live_channel": null
+            }
+          ]
+        },
+        {
+          "league_name": "อิสราเอล พรีเมียร์ลีก (Israeli Premier League)",
+          "matches": [
+            {
+              "time": "19:00",
+              "status": null,
+              "home_team": {
+                "raw": "[11]ฮาโปเอล เยรูซาเลม",
+                "name": "ฮาโปเอล เยรูซาเลม",
+                "rank": "11"
+              },
+              "away_team": {
+                "raw": "ฮาโปเอล เพตาห์ ทิกวา[12]",
+                "name": "ฮาโปเอล เพตาห์ ทิกวา",
+                "rank": "12"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.25",
+                "lines": [
+                  "0.25"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด เยรูซาเลม มีเคลม",
                 "analysis": null
               },
               "live_channel": null
@@ -1800,9 +1836,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75 0.75 -10",
+                "raw": "0.75 0.75 -10 0.75",
                 "lines": [
-                  "0.75 0.75 -10"
+                  "0.75 0.75 -10 0.75"
                 ]
               },
               "tip": {
@@ -2424,9 +2460,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75 0.75 -10",
+                "raw": "0.75 0.75 -10 -",
                 "lines": [
-                  "0.75 0.75 -10"
+                  "0.75 0.75 -10 -"
                 ]
               },
               "tip": {
@@ -2486,9 +2522,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.75 1.5",
+                "raw": "1.75 1.5 -",
                 "lines": [
-                  "1.75 1.5"
+                  "1.75 1.5 -"
                 ]
               },
               "tip": {
@@ -2709,8 +2745,8 @@
     }
   ],
   "total_dates": 1,
-  "total_leagues": 33,
-  "total_matches": 79,
+  "total_leagues": 34,
+  "total_matches": 80,
   "total_analysis_links": 4,
   "total_analysis_embedded": 4
 }
