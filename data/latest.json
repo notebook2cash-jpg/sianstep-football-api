@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-20T12:56:45.517Z",
+  "scraped_at": "2026-12-20T14:00:38.627Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -392,10 +392,10 @@
                 "rank": "8"
               },
               "score": {
-                "text": "1 - 1",
-                "home": 1,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.25 0.25 -10 0.25",
@@ -915,10 +915,10 @@
                 "rank": "17"
               },
               "score": {
-                "text": "2 - 0",
-                "home": 2,
-                "away": 0,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "1 1.25 -10 1.25 -5",
@@ -1259,7 +1259,7 @@
           "matches": [
             {
               "time": "19:00",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[10]อเบอร์ดีน",
                 "name": "อเบอร์ดีน",
@@ -1271,10 +1271,10 @@
                 "rank": "2"
               },
               "score": {
-                "text": "0 - 2",
-                "home": 0,
-                "away": 2,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "1.25 1.25 -10 1.25 -5",
@@ -1325,8 +1325,8 @@
           "league_name": "ตุรกี ซุปเปอร์ลีก (Turkey Super League)",
           "matches": [
             {
-              "time": null,
-              "status": "FT",
+              "time": "17:30",
+              "status": null,
               "home_team": {
                 "raw": "[14]เกนเคลอร์บิลิจี้",
                 "name": "เกนเคลอร์บิลิจี้",
@@ -1338,8 +1338,8 @@
                 "rank": "12"
               },
               "score": {
-                "text": "2 - 1",
-                "home": 2,
+                "text": "1 - 1",
+                "home": 1,
                 "away": 1,
                 "is_known": true
               },
@@ -1436,10 +1436,10 @@
                 "rank": "5"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
-                "away": 0,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.25 0.5 -5",
@@ -1821,7 +1821,7 @@
           "matches": [
             {
               "time": "19:00",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[9]บูดาเปสต์ ฮอนเวด",
                 "name": "บูดาเปสต์ ฮอนเวด",
@@ -1833,10 +1833,10 @@
                 "rank": "3"
               },
               "score": {
-                "text": "0 - 1",
-                "home": 0,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.25",
@@ -2301,7 +2301,7 @@
           "matches": [
             {
               "time": "19:00",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[10]ฮาลิแฟกซ์ ทาว์น",
                 "name": "ฮาลิแฟกซ์ ทาว์น",
@@ -2313,10 +2313,10 @@
                 "rank": "20"
               },
               "score": {
-                "text": "0 - 1",
-                "home": 0,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.75 0.75 -10",
@@ -2411,10 +2411,10 @@
                 "rank": "5"
               },
               "score": {
-                "text": "1 - 0",
-                "home": 1,
-                "away": 0,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.5 0.25 -10",
@@ -2442,10 +2442,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
-                "away": 0,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.75 0.5",
@@ -2473,10 +2473,10 @@
                 "rank": "17"
               },
               "score": {
-                "text": "2 - 0",
-                "home": 2,
-                "away": 0,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "เสมอ 0.25 -5 0.25 -10",
@@ -2736,10 +2736,10 @@
                 "rank": "4"
               },
               "score": {
-                "text": "2 - 1",
-                "home": 2,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "เสมอ 0.25",
@@ -2889,7 +2889,7 @@
           "matches": [
             {
               "time": "17:30",
-              "status": "FT",
+              "status": null,
               "home_team": {
                 "raw": "[18]อิสตันบูลสปอร์",
                 "name": "อิสตันบูลสปอร์",
@@ -2901,8 +2901,8 @@
                 "rank": "19"
               },
               "score": {
-                "text": "3 - 0",
-                "home": 3,
+                "text": "0 - 0",
+                "home": 0,
                 "away": 0,
                 "is_known": true
               },
@@ -3298,10 +3298,10 @@
                 "rank": "10"
               },
               "score": {
-                "text": "0 - 1",
-                "home": 0,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.5",
@@ -3437,10 +3437,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "5 - 1",
-                "home": 5,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "1.75 1.75 -10",
@@ -3468,10 +3468,10 @@
                 "rank": "5"
               },
               "score": {
-                "text": "1 - 1",
-                "home": 1,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.75 0.5 0.5 -10",
@@ -3487,7 +3487,7 @@
             },
             {
               "time": "19:00",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[11]ราชบุรี มิตรผล เอฟซี",
                 "name": "ราชบุรี มิตรผล เอฟซี",
@@ -3499,10 +3499,10 @@
                 "rank": "15"
               },
               "score": {
-                "text": "1 - 0",
-                "home": 1,
-                "away": 0,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "1.75 1.75 -10 1.75",
@@ -3535,10 +3535,10 @@
                 "rank": "6"
               },
               "score": {
-                "text": "2 - 2",
-                "home": 2,
-                "away": 2,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.25",
@@ -3566,10 +3566,10 @@
                 "rank": "7"
               },
               "score": {
-                "text": "5 - 1",
-                "home": 5,
-                "away": 1,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.25",
@@ -3597,10 +3597,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
-                "away": 0,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.5 0.75",
@@ -3616,7 +3616,7 @@
             },
             {
               "time": "19:00",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[10]อุตรดิตถ์",
                 "name": "อุตรดิตถ์",
@@ -3628,10 +3628,10 @@
                 "rank": "2"
               },
               "score": {
-                "text": "1 - 0",
-                "home": 1,
-                "away": 0,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "0.25 เสมอ",
@@ -3659,10 +3659,10 @@
                 "rank": "18"
               },
               "score": {
-                "text": "1 - 2",
-                "home": 1,
-                "away": 2,
-                "is_known": true
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
               },
               "odds": {
                 "raw": "1.25",
