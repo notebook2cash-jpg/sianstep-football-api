@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-20T14:00:38.627Z",
+  "scraped_at": "2026-12-20T18:02:29.050Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -10,8 +10,8 @@
           "league_name": "พรีเมียร์ลีกอังกฤษ (Premier League)",
           "matches": [
             {
-              "time": "21:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[4]ไบรท์ตัน โฮฟ อัลเบี้ยน",
                 "name": "ไบรท์ตัน โฮฟ อัลเบี้ยน",
@@ -23,10 +23,10 @@
                 "rank": "18"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "4 - 0",
+                "home": 4,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25 1.5 -10 1.5",
@@ -62,7 +62,7 @@
             },
             {
               "time": "21:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[15]น็อตติ้งแฮม ฟอเรสต์",
                 "name": "น็อตติ้งแฮม ฟอเรสต์",
@@ -74,10 +74,10 @@
                 "rank": "13"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 1",
+                "home": 2,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.25 0.25 -10 0.25 -5",
@@ -113,8 +113,8 @@
               "live_channel": "MonoMax"
             },
             {
-              "time": "21:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[17]ซันเดอร์แลนด์",
                 "name": "ซันเดอร์แลนด์",
@@ -126,10 +126,10 @@
                 "rank": "20"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 2",
+                "home": 2,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.25 -5",
@@ -176,10 +176,10 @@
                 "rank": "19"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25 1.5 -10 1.5 -5",
@@ -219,8 +219,8 @@
           "league_name": "บุนเดสลีกา เยอรมัน (Germany BundesLiga)",
           "matches": [
             {
-              "time": "21:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[4]ไฟร์บวร์ก",
                 "name": "ไฟร์บวร์ก",
@@ -232,10 +232,10 @@
                 "rank": "11"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 1",
+                "home": 2,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.5 -5",
@@ -284,10 +284,10 @@
                 "rank": "14"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.75 -5",
@@ -380,7 +380,7 @@
           "matches": [
             {
               "time": "18:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[17]ฟิออเรนติน่า",
                 "name": "ฟิออเรนติน่า",
@@ -392,10 +392,10 @@
                 "rank": "8"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 3",
+                "home": 1,
+                "away": 3,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.25 -10 0.25",
@@ -430,8 +430,8 @@
               "live_channel": "True Premier Football 3 (603)"
             },
             {
-              "time": "21:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[13]โตริโน่",
                 "name": "โตริโน่",
@@ -443,10 +443,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.5 -5",
@@ -481,8 +481,8 @@
               "live_channel": "True Premier Football 3 (603)"
             },
             {
-              "time": "21:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[18]เอซี เวนิช",
                 "name": "เอซี เวนิช",
@@ -494,10 +494,10 @@
                 "rank": "14"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 2",
+                "home": 1,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.25 -5",
@@ -642,7 +642,7 @@
           "matches": [
             {
               "time": "20:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[14]ราโย่ บาเยกาโน่",
                 "name": "ราโย่ บาเยกาโน่",
@@ -654,10 +654,10 @@
                 "rank": "20"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "3 - 2",
+                "home": 3,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 1 -5 1",
@@ -704,10 +704,10 @@
                 "rank": "3"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.5 -5",
@@ -849,9 +849,9 @@
               "time": "03:00",
               "status": null,
               "home_team": {
-                "raw": "[12]เดปอร์ติโบ ลา คอรุนญ่า",
+                "raw": "[13]เดปอร์ติโบ ลา คอรุนญ่า",
                 "name": "เดปอร์ติโบ ลา คอรุนญ่า",
-                "rank": "12"
+                "rank": "13"
               },
               "away_team": {
                 "raw": "เรอัล มาดริด[2]",
@@ -902,8 +902,8 @@
           "league_name": "ฮอลแลนด์ เอเรดิวิซี่ (Netherlands Eredivisie)",
           "matches": [
             {
-              "time": "18:15",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[9]เอ็นอีซี ไนจ์เมเก้น",
                 "name": "เอ็นอีซี ไนจ์เมเก้น",
@@ -915,10 +915,10 @@
                 "rank": "17"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "3 - 0",
+                "home": 3,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1 1.25 -10 1.25 -5",
@@ -934,7 +934,7 @@
             },
             {
               "time": "20:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[6]เฟเยนูร์ด ร็อตเธอร์ดัม",
                 "name": "เฟเยนูร์ด ร็อตเธอร์ดัม",
@@ -946,10 +946,10 @@
                 "rank": "4"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 4",
+                "home": 1,
+                "away": 4,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.25 -10 0.25 0.5 -5",
@@ -965,7 +965,7 @@
             },
             {
               "time": "20:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[12]เอสซี คัมบูร์",
                 "name": "เอสซี คัมบูร์",
@@ -977,10 +977,10 @@
                 "rank": "8"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 2",
+                "home": 1,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 เสมอ",
@@ -1008,10 +1008,10 @@
                 "rank": "2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 1 -5 1 -10 1.25 -5",
@@ -1063,7 +1063,7 @@
           "matches": [
             {
               "time": "22:30",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[11]นาซิอองนาล ดา มาไดร่า",
                 "name": "นาซิอองนาล ดา มาไดร่า",
@@ -1075,10 +1075,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 เสมอ",
@@ -1161,7 +1161,7 @@
           "matches": [
             {
               "time": "20:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[11]วาดุซ",
                 "name": "วาดุซ",
@@ -1173,10 +1173,10 @@
                 "rank": "1"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 2",
+                "home": 2,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 0.75 -5 0.5 -5 0.5 -10",
@@ -1192,7 +1192,7 @@
             },
             {
               "time": "22:30",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[7]เซอร์เวตต์",
                 "name": "เซอร์เวตต์",
@@ -1204,10 +1204,10 @@
                 "rank": "2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.75 -5",
@@ -1223,7 +1223,7 @@
             },
             {
               "time": "22:30",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[8]เอฟซี ธูน",
                 "name": "เอฟซี ธูน",
@@ -1235,10 +1235,10 @@
                 "rank": "3"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.5 -10 0.5 -5",
@@ -1258,8 +1258,8 @@
           "league_name": "สก็อตแลนด์ พรีเมียร์ลีก (Scottish Premier League)",
           "matches": [
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[10]อเบอร์ดีน",
                 "name": "อเบอร์ดีน",
@@ -1271,10 +1271,10 @@
                 "rank": "2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 3",
+                "home": 0,
+                "away": 3,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25 1.25 -10 1.25 -5",
@@ -1289,8 +1289,8 @@
               "live_channel": "True Premier Football 5 (605)"
             },
             {
-              "time": "21:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[1]กลาสโกว์ เรนเจอร์ส",
                 "name": "กลาสโกว์ เรนเจอร์ส",
@@ -1302,10 +1302,10 @@
                 "rank": "3"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "4 - 1",
+                "home": 4,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "1 1 -5 1 -10",
@@ -1325,8 +1325,8 @@
           "league_name": "ตุรกี ซุปเปอร์ลีก (Turkey Super League)",
           "matches": [
             {
-              "time": "17:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[14]เกนเคลอร์บิลิจี้",
                 "name": "เกนเคลอร์บิลิจี้",
@@ -1338,8 +1338,8 @@
                 "rank": "12"
               },
               "score": {
-                "text": "1 - 1",
-                "home": 1,
+                "text": "2 - 1",
+                "home": 2,
                 "away": 1,
                 "is_known": true
               },
@@ -1357,7 +1357,7 @@
             },
             {
               "time": "20:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[16]ซัมซั่นสปอร์",
                 "name": "ซัมซั่นสปอร์",
@@ -1369,10 +1369,10 @@
                 "rank": "17"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.5 -5 0.25",
@@ -1400,10 +1400,10 @@
                 "rank": "9"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.5 1.5 -5 1.5 -10",
@@ -1423,8 +1423,8 @@
           "league_name": "เบลเยี่ยม จูปิแลร์ ลีก",
           "matches": [
             {
-              "time": "19:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[7]สตองดาร์ด ลีแอช",
                 "name": "สตองดาร์ด ลีแอช",
@@ -1436,10 +1436,10 @@
                 "rank": "5"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 2",
+                "home": 0,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.5 -5",
@@ -1467,10 +1467,10 @@
                 "rank": "18"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "4 - 1",
+                "home": 4,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25 1.25 -10",
@@ -1524,9 +1524,9 @@
                 "rank": "14"
               },
               "away_team": {
-                "raw": "เคเอเอ เกนท์[3]",
+                "raw": "เคเอเอ เกนท์[4]",
                 "name": "เคเอเอ เกนท์",
-                "rank": "3"
+                "rank": "4"
               },
               "score": {
                 "text": "? - ?",
@@ -1565,10 +1565,10 @@
                 "rank": "4"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 3",
+                "home": 2,
+                "away": 3,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -1619,8 +1619,8 @@
           "league_name": "โครเอเชีย ดิวิชั่น1 (Croatia Division1)",
           "matches": [
             {
-              "time": "21:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[1]ดินาโม ซาเกร็บ",
                 "name": "ดินาโม ซาเกร็บ",
@@ -1632,10 +1632,10 @@
                 "rank": "2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 1",
+                "home": 2,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "1 1.25",
@@ -1668,10 +1668,10 @@
                 "rank": "9"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "3 - 0",
+                "home": 3,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "2.5 2.5 -10 2.5",
@@ -1687,7 +1687,7 @@
             },
             {
               "time": "22:30",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[1]พานาธิไนกอส",
                 "name": "พานาธิไนกอส",
@@ -1699,10 +1699,10 @@
                 "rank": "10"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "2.25 2",
@@ -1730,10 +1730,10 @@
                 "rank": "8"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.75 -5 0.5",
@@ -1820,8 +1820,8 @@
           "league_name": "ฮังการีดิวิชั่น1 (Hungary Division1)",
           "matches": [
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[9]บูดาเปสต์ ฮอนเวด",
                 "name": "บูดาเปสต์ ฮอนเวด",
@@ -1833,10 +1833,10 @@
                 "rank": "3"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 2",
+                "home": 0,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25",
@@ -1852,7 +1852,7 @@
             },
             {
               "time": "21:15",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[10]วาร์ดา เซ",
                 "name": "วาร์ดา เซ",
@@ -1864,10 +1864,10 @@
                 "rank": "11"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 2",
+                "home": 2,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -1895,10 +1895,10 @@
                 "rank": "8"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.25",
@@ -1919,7 +1919,7 @@
           "matches": [
             {
               "time": "20:45",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[D1-3]ปารีส เอฟซี",
                 "name": "ปารีส เอฟซี",
@@ -1931,10 +1931,10 @@
                 "rank": "D2-15"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 3",
+                "home": 2,
+                "away": 3,
+                "is_known": true
               },
               "odds": {
                 "raw": "2.25 2 -5 2 -10",
@@ -1950,7 +1950,7 @@
             },
             {
               "time": "20:45",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[D1-4]โอลิมปิก ลียง",
                 "name": "โอลิมปิก ลียง",
@@ -1962,10 +1962,10 @@
                 "rank": "D2-2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 2",
+                "home": 2,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.5 1.25 1.5 -10 1.5 -5",
@@ -1980,8 +1980,8 @@
               "live_channel": "YOUTUBE"
             },
             {
-              "time": "20:45",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[N2-5]คาสตาเน็ต",
                 "name": "คาสตาเน็ต",
@@ -1993,10 +1993,10 @@
                 "rank": "D1-2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 5",
+                "home": 0,
+                "away": 5,
+                "is_known": true
               },
               "odds": {
                 "raw": "2.5",
@@ -2012,7 +2012,7 @@
             },
             {
               "time": "20:45",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[D3-15]วาล็องเซียนส์",
                 "name": "วาล็องเซียนส์",
@@ -2024,10 +2024,10 @@
                 "rank": "D1-7"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 3",
+                "home": 1,
+                "away": 3,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.5 1.75 -5",
@@ -2042,8 +2042,8 @@
               "live_channel": "YOUTUBE"
             },
             {
-              "time": "20:45",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[N2-10]Sable-sur-Sarthe",
                 "name": "Sable-sur-Sarthe",
@@ -2055,10 +2055,10 @@
                 "rank": "D1-6"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 6",
+                "home": 0,
+                "away": 6,
+                "is_known": true
               },
               "odds": {
                 "raw": "2.5",
@@ -2264,8 +2264,8 @@
           "league_name": "ลีกทู อังกฤษ (League Two England)",
           "matches": [
             {
-              "time": "20:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[18]โคลเชสเตอร์ ยูไนเต็ด",
                 "name": "โคลเชสเตอร์ ยูไนเต็ด",
@@ -2277,10 +2277,10 @@
                 "rank": "13"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ 0.25",
@@ -2300,8 +2300,8 @@
           "league_name": "อังกฤษ คอนเฟอเรนช์ (England Conference)",
           "matches": [
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[10]ฮาลิแฟกซ์ ทาว์น",
                 "name": "ฮาลิแฟกซ์ ทาว์น",
@@ -2313,10 +2313,10 @@
                 "rank": "20"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 1",
+                "home": 2,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 0.75 -10",
@@ -2332,7 +2332,7 @@
             },
             {
               "time": "21:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[19]วีลด์สโตน เอฟซี",
                 "name": "วีลด์สโตน เอฟซี",
@@ -2344,10 +2344,10 @@
                 "rank": "8"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.25 -5",
@@ -2375,10 +2375,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.5 1.75 -5",
@@ -2399,7 +2399,7 @@
           "matches": [
             {
               "time": "19:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[11]ฮันโนเวอร์ 96",
                 "name": "ฮันโนเวอร์ 96",
@@ -2411,10 +2411,10 @@
                 "rank": "5"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "3 - 1",
+                "home": 3,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.25 -10",
@@ -2429,8 +2429,8 @@
               "live_channel": "YOUTUBE, AIS PLAY"
             },
             {
-              "time": "19:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[9]ไฮน์เดนเฮลม์",
                 "name": "ไฮน์เดนเฮลม์",
@@ -2442,10 +2442,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "3 - 2",
+                "home": 3,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 0.5",
@@ -2461,7 +2461,7 @@
             },
             {
               "time": "19:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[15]ดาร์มสตัดท์",
                 "name": "ดาร์มสตัดท์",
@@ -2473,10 +2473,10 @@
                 "rank": "17"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 0",
+                "home": 2,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ 0.25 -5 0.25 -10",
@@ -2496,8 +2496,8 @@
           "league_name": "กัลโช่ เซเรียบี อิตาลี่ (Italy Serie B)",
           "matches": [
             {
-              "time": "21:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[17]คาตันซาโร่",
                 "name": "คาตันซาโร่",
@@ -2509,10 +2509,10 @@
                 "rank": "14"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.75 -5",
@@ -2540,10 +2540,10 @@
                 "rank": "18"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25 1.25 -5 1.25 -10",
@@ -2564,7 +2564,7 @@
           "matches": [
             {
               "time": "20:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[18]อัลบาเซเต้",
                 "name": "อัลบาเซเต้",
@@ -2576,10 +2576,10 @@
                 "rank": "7"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -2607,10 +2607,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.25 -5",
@@ -2724,7 +2724,7 @@
           "matches": [
             {
               "time": "18:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[11]วิเซล่า",
                 "name": "วิเซล่า",
@@ -2736,10 +2736,10 @@
                 "rank": "4"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "3 - 2",
+                "home": 3,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ 0.25",
@@ -2754,8 +2754,8 @@
               "live_channel": null
             },
             {
-              "time": "21:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[12]ไลซอส",
                 "name": "ไลซอส",
@@ -2767,10 +2767,10 @@
                 "rank": "7"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.25 -10",
@@ -2834,10 +2834,10 @@
                 "rank": "9"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -2889,7 +2889,7 @@
           "matches": [
             {
               "time": "17:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[18]อิสตันบูลสปอร์",
                 "name": "อิสตันบูลสปอร์",
@@ -2901,8 +2901,8 @@
                 "rank": "19"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
+                "text": "3 - 0",
+                "home": 3,
                 "away": 0,
                 "is_known": true
               },
@@ -2919,8 +2919,8 @@
               "live_channel": null
             },
             {
-              "time": "20:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[4]เอเดอร์",
                 "name": "เอเดอร์",
@@ -2932,10 +2932,10 @@
                 "rank": "14"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 0",
+                "home": 2,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75",
@@ -2963,10 +2963,10 @@
                 "rank": "7"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25",
@@ -3018,7 +3018,7 @@
             },
             {
               "time": "20:30",
-              "status": null,
+              "status": "เลื่อน",
               "home_team": {
                 "raw": "[8]สเตลเลนบอส เอฟซี",
                 "name": "สเตลเลนบอส เอฟซี",
@@ -3048,8 +3048,8 @@
               "live_channel": null
             },
             {
-              "time": "20:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[14]ทีเอส กาแล็กซี่",
                 "name": "ทีเอส กาแล็กซี่",
@@ -3061,10 +3061,10 @@
                 "rank": "5"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -3079,8 +3079,8 @@
               "live_channel": null
             },
             {
-              "time": "20:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[16]ริชาร์ดส์ เบย์",
                 "name": "ริชาร์ดส์ เบย์",
@@ -3092,10 +3092,10 @@
                 "rank": "11"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 0",
+                "home": 2,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ - -10",
@@ -3164,10 +3164,10 @@
                 "rank": "1"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -3286,7 +3286,7 @@
           "matches": [
             {
               "time": "18:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[6]ไฮเดอราบัด",
                 "name": "ไฮเดอราบัด",
@@ -3298,10 +3298,10 @@
                 "rank": "10"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 2",
+                "home": 1,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5",
@@ -3316,8 +3316,8 @@
               "live_channel": null
             },
             {
-              "time": "21:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[12]โอริสสา เอฟซี",
                 "name": "โอริสสา เอฟซี",
@@ -3329,10 +3329,10 @@
                 "rank": "7"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25",
@@ -3424,8 +3424,8 @@
           "league_name": "ไทยแลนด์พรีเมียร์ลีก (T1) (Thailand Premier League)",
           "matches": [
             {
-              "time": "18:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[3]บุรีรัมย์ ยูไนเต็ด",
                 "name": "บุรีรัมย์ ยูไนเต็ด",
@@ -3437,10 +3437,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "5 - 1",
+                "home": 5,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.75 1.75 -10",
@@ -3455,8 +3455,8 @@
               "live_channel": "AIS PLAY"
             },
             {
-              "time": "18:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[14]ชลบุรี เอฟซี",
                 "name": "ชลบุรี เอฟซี",
@@ -3468,10 +3468,10 @@
                 "rank": "5"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 0.5 0.5 -10",
@@ -3486,8 +3486,8 @@
               "live_channel": "AIS PLAY"
             },
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[11]ราชบุรี มิตรผล เอฟซี",
                 "name": "ราชบุรี มิตรผล เอฟซี",
@@ -3499,10 +3499,10 @@
                 "rank": "15"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 0",
+                "home": 2,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.75 1.75 -10 1.75",
@@ -3523,7 +3523,7 @@
           "matches": [
             {
               "time": "18:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[16]โปลิศ เทโร เอฟซี",
                 "name": "โปลิศ เทโร เอฟซี",
@@ -3535,10 +3535,10 @@
                 "rank": "6"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 2",
+                "home": 2,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25",
@@ -3553,8 +3553,8 @@
               "live_channel": "AIS PLAY"
             },
             {
-              "time": "18:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[13]จันทบุรีเอฟซี",
                 "name": "จันทบุรีเอฟซี",
@@ -3566,10 +3566,10 @@
                 "rank": "7"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "5 - 1",
+                "home": 5,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25",
@@ -3585,7 +3585,7 @@
             },
             {
               "time": "18:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[8]สตูล ยูไนเต็ด",
                 "name": "สตูล ยูไนเต็ด",
@@ -3597,10 +3597,10 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.75",
@@ -3616,7 +3616,7 @@
             },
             {
               "time": "19:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[10]อุตรดิตถ์",
                 "name": "อุตรดิตถ์",
@@ -3628,10 +3628,10 @@
                 "rank": "2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 1",
+                "home": 2,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 เสมอ",
@@ -3647,7 +3647,7 @@
             },
             {
               "time": "19:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[5]เมืองทอง ยูไนเต็ด",
                 "name": "เมืองทอง ยูไนเต็ด",
@@ -3659,10 +3659,10 @@
                 "rank": "18"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "3 - 2",
+                "home": 3,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25",
@@ -3695,10 +3695,10 @@
                 "rank": "SPL-6"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.75 1.75 -10",
