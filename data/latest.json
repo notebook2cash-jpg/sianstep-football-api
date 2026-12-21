@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-21T14:00:44.852Z",
+  "scraped_at": "2026-12-21T16:25:33.780Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -265,8 +265,8 @@
           "league_name": "กรีซ ซูเปอร์ลีก 2 (Greece Super League 2)",
           "matches": [
             {
-              "time": "20:00",
-              "status": "HT",
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[9]แอสเตอร์ราส ทริโปลี บี",
                 "name": "แอสเตอร์ราส ทริโปลี บี",
@@ -278,9 +278,9 @@
                 "rank": "5"
               },
               "score": {
-                "text": "0 - 1",
+                "text": "0 - 2",
                 "home": 0,
-                "away": 1,
+                "away": 2,
                 "is_known": true
               },
               "odds": {
@@ -296,8 +296,8 @@
               "live_channel": null
             },
             {
-              "time": "20:00",
-              "status": "HT",
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[14]เปียร์กอส เอเอฟซี",
                 "name": "เปียร์กอส เอเอฟซี",
@@ -309,9 +309,9 @@
                 "rank": "8"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
-                "away": 0,
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
                 "is_known": true
               },
               "odds": {
@@ -453,10 +453,10 @@
                 "rank": "17"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5",
@@ -814,10 +814,10 @@
                 "rank": "1"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "2.25 2.5 -10 2.5",
@@ -881,10 +881,10 @@
                 "rank": "13"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25 1.5 -10",
