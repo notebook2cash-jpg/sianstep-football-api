@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-22T14:00:43.006Z",
+  "scraped_at": "2026-12-22T14:42:22.495Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -203,7 +203,7 @@
             },
             {
               "time": "20:30",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[D1-7]คาซิมปาซ่า",
                 "name": "คาซิมปาซ่า",
@@ -821,8 +821,8 @@
               "live_channel": null
             },
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[18]เปอร์ซิจับ เจพารา",
                 "name": "เปอร์ซิจับ เจพารา",
@@ -834,9 +834,9 @@
                 "rank": "2"
               },
               "score": {
-                "text": "1 - 2",
+                "text": "1 - 4",
                 "home": 1,
-                "away": 2,
+                "away": 4,
                 "is_known": true
               },
               "odds": {
@@ -932,10 +932,10 @@
                 "rank": "2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.25 -10",
@@ -956,7 +956,7 @@
           "matches": [
             {
               "time": "20:00",
-              "status": "HT",
+              "status": null,
               "home_team": {
                 "raw": "[3]เอสเพอรานซ์ ตูนิส",
                 "name": "เอสเพอรานซ์ ตูนิส",
@@ -992,7 +992,7 @@
           "matches": [
             {
               "time": "21:00",
-              "status": null,
+              "status": "TBD",
               "home_team": {
                 "raw": "[D1C-15]ไทเกรส ยูเอเอ็นแอล",
                 "name": "ไทเกรส ยูเอเอ็นแอล",
