@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-22T12:30:35.880Z",
+  "scraped_at": "2026-12-22T14:00:43.006Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -171,8 +171,8 @@
           "league_name": "ตุรกี คัพ (Turkey Cup)",
           "matches": [
             {
-              "time": "18:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[D1-12]คอนยาสปอร์",
                 "name": "คอนยาสปอร์",
@@ -184,10 +184,10 @@
                 "rank": "1."
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 1",
+                "home": 2,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.25 1.25 -10 1.25",
@@ -215,10 +215,10 @@
                 "rank": "3-1"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "2 2 -10 1.75 -10",
@@ -729,7 +729,7 @@
           "matches": [
             {
               "time": "15:30",
-              "status": "HT",
+              "status": "FT",
               "home_team": {
                 "raw": "[1]เดวา ยูไนเต็ด เอฟซี",
                 "name": "เดวา ยูไนเต็ด เอฟซี",
@@ -741,9 +741,9 @@
                 "rank": "5"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
-                "away": 0,
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
                 "is_known": true
               },
               "odds": {
@@ -760,7 +760,7 @@
             },
             {
               "time": "15:30",
-              "status": "HT",
+              "status": "FT",
               "home_team": {
                 "raw": "[7]มาลุต ยูไนเต็ด",
                 "name": "มาลุต ยูไนเต็ด",
@@ -772,9 +772,9 @@
                 "rank": "17"
               },
               "score": {
-                "text": "1 - 1",
-                "home": 1,
-                "away": 1,
+                "text": "3 - 3",
+                "home": 3,
+                "away": 3,
                 "is_known": true
               },
               "odds": {
@@ -790,8 +790,8 @@
               "live_channel": null
             },
             {
-              "time": "15:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[15]พีเอสไอเอ็ม ยอคยาการ์ต้า",
                 "name": "พีเอสไอเอ็ม ยอคยาการ์ต้า",
@@ -803,8 +803,8 @@
                 "rank": "14"
               },
               "score": {
-                "text": "1 - 1",
-                "home": 1,
+                "text": "3 - 1",
+                "home": 3,
                 "away": 1,
                 "is_known": true
               },
@@ -834,10 +834,10 @@
                 "rank": "2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 2",
+                "home": 1,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "2 2 -10 1.75",
@@ -852,8 +852,8 @@
               "live_channel": null
             },
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[16]เปอร์เซบายา สุราบายา",
                 "name": "เปอร์เซบายา สุราบายา",
@@ -865,10 +865,10 @@
                 "rank": "10"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 2",
+                "home": 0,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.5 -10 0.5 -5 0.5 -10",
@@ -889,7 +889,7 @@
           "matches": [
             {
               "time": "18:30",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[1]เบงกาลูรู",
                 "name": "เบงกาลูรู",
@@ -901,10 +901,10 @@
                 "rank": "8"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.75 -5",
@@ -956,7 +956,7 @@
           "matches": [
             {
               "time": "20:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[3]เอสเพอรานซ์ ตูนิส",
                 "name": "เอสเพอรานซ์ ตูนิส",
@@ -968,10 +968,10 @@
                 "rank": "13"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 0",
+                "home": 2,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.5",
@@ -1027,8 +1027,8 @@
           "league_name": "ไทยแลนด์พรีเมียร์ลีก (T1) (Thailand Premier League)",
           "matches": [
             {
-              "time": "18:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[6]ระยอง เอฟซี",
                 "name": "ระยอง เอฟซี",
@@ -1040,10 +1040,10 @@
                 "rank": "7"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "4 - 1",
+                "home": 4,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.25 -10 0.25 -5",
@@ -1058,8 +1058,8 @@
               "live_channel": "AIS PLAY"
             },
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[3]ทรู แบงค็อก ยูไนเต็ด",
                 "name": "ทรู แบงค็อก ยูไนเต็ด",
@@ -1071,10 +1071,10 @@
                 "rank": "14"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "1",
