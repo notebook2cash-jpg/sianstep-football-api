@@ -1,47 +1,11 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-23T14:29:23.564Z",
+  "scraped_at": "2026-12-24T01:00:38.312Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
-      "date_label": "โปรแกรมบอล วันที่ 23/12/2569",
+      "date_label": "โปรแกรมบอล วันที่ 24/12/2569",
       "leagues": [
-        {
-          "league_name": "กรีซ ซูปเปอร์ลีก (Greece Super League)",
-          "matches": [
-            {
-              "time": "01:00",
-              "status": null,
-              "home_team": {
-                "raw": "[2]โอลิมเปียกอส ไพรีอัส",
-                "name": "โอลิมเปียกอส ไพรีอัส",
-                "rank": "2"
-              },
-              "away_team": {
-                "raw": "เออีเค เอเธนส์[3]",
-                "name": "เออีเค เอเธนส์",
-                "rank": "3"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.25 0.5 0.5 -10",
-                "lines": [
-                  "0.25 0.5 0.5 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด โอลิมเปียกอส หยอดเบาๆ",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
         {
           "league_name": "ตุรกี คัพ (Turkey Cup)",
           "matches": [
@@ -49,14 +13,14 @@
               "time": "17:00",
               "status": null,
               "home_team": {
-                "raw": "[1.]บันไดมาสปอร์",
-                "name": "บันไดมาสปอร์",
-                "rank": "1."
+                "raw": "[D1-17]กาเซียนเท็ป บี.บี.",
+                "name": "กาเซียนเท็ป บี.บี.",
+                "rank": "D1-17"
               },
               "away_team": {
-                "raw": "เกนเคลอร์บิลิจี้[D1-11]",
-                "name": "เกนเคลอร์บิลิจี้",
-                "rank": "D1-11"
+                "raw": "บาลิเคซิสปอร์[3-5]",
+                "name": "บาลิเคซิสปอร์",
+                "rank": "3-5"
               },
               "score": {
                 "text": "? - ?",
@@ -65,13 +29,13 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75 1.75 1.75 -10",
+                "raw": "2.25",
                 "lines": [
-                  "0.75 1.75 1.75 -10"
+                  "2.25"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด บันไดมาสปอร์ รอยิง",
+                "text": "ทีเด็ด บาลิเคซิสปอร์ รอยิง",
                 "analysis": null
               },
               "live_channel": null
@@ -80,14 +44,14 @@
               "time": "19:00",
               "status": null,
               "home_team": {
-                "raw": "[1.]ชีวาสสปอร์",
-                "name": "ชีวาสสปอร์",
+                "raw": "[1.]เคซิโอเรนกูคู",
+                "name": "เคซิโอเรนกูคู",
                 "rank": "1."
               },
               "away_team": {
-                "raw": "ซัมซั่นสปอร์[D1-16]",
-                "name": "ซัมซั่นสปอร์",
-                "rank": "D1-16"
+                "raw": "โคแคลิสปอร์[D1-5]",
+                "name": "โคแคลิสปอร์",
+                "rank": "D1-5"
               },
               "score": {
                 "text": "? - ?",
@@ -96,44 +60,13 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.5 3 2.75",
+                "raw": "0.5",
                 "lines": [
-                  "1.5 3 2.75"
+                  "0.5"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด ซัมซั่น มั่นใจ",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "20:00",
-              "status": null,
-              "home_team": {
-                "raw": "[D1-14]เอร์ซูรุมสปอร์ บีบี",
-                "name": "เอร์ซูรุมสปอร์ บีบี",
-                "rank": "D1-14"
-              },
-              "away_team": {
-                "raw": "อันตัลยาสปอร์[1.]",
-                "name": "อันตัลยาสปอร์",
-                "rank": "1."
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1 1.75",
-                "lines": [
-                  "1 1.75"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด อันตัลยาสปอร์ รอรับเงิน",
+                "text": "ทีเด็ด โคแค แน่จริง",
                 "analysis": null
               },
               "live_channel": null
@@ -142,14 +75,14 @@
               "time": "21:00",
               "status": null,
               "home_team": {
-                "raw": "[1.]คารากูมรัค",
-                "name": "คารากูมรัค",
-                "rank": "1."
+                "raw": "[D1-10]กัซเทป",
+                "name": "กัซเทป",
+                "rank": "D1-10"
               },
               "away_team": {
-                "raw": "เคย์เคอร์ ริเซสปอร์[D1-9]",
-                "name": "เคย์เคอร์ ริเซสปอร์",
-                "rank": "D1-9"
+                "raw": "โครัม เอฟเค[D1-13]",
+                "name": "โครัม เอฟเค",
+                "rank": "D1-13"
               },
               "score": {
                 "text": "? - ?",
@@ -158,13 +91,13 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5 1",
+                "raw": "0.5",
                 "lines": [
-                  "0.5 1"
+                  "0.5"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด ริเซสปอร์ รอเฮ",
+                "text": "ทีเด็ด กัซเทป เก็บชัย",
                 "analysis": null
               },
               "live_channel": null
@@ -173,14 +106,14 @@
               "time": "23:00",
               "status": null,
               "home_team": {
-                "raw": "[D1-15]อลันยาสปอร์",
-                "name": "อลันยาสปอร์",
-                "rank": "D1-15"
+                "raw": "[D1-3]แทร็บซอนสปอร์",
+                "name": "แทร็บซอนสปอร์",
+                "rank": "D1-3"
               },
               "away_team": {
-                "raw": "เฮคิโมกลู ทราบซอน[2BG-10]",
-                "name": "เฮคิโมกลู ทราบซอน",
-                "rank": "2BG-10"
+                "raw": "เซบัต เจนคลิกสปอร์[2LB-8]",
+                "name": "เซบัต เจนคลิกสปอร์",
+                "rank": "2LB-8"
               },
               "score": {
                 "text": "? - ?",
@@ -189,13 +122,13 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.5",
+                "raw": "2.25",
                 "lines": [
-                  "1.5"
+                  "2.25"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด อลันยา คว้าชัย",
+                "text": "ทีเด็ด แทร็บซอนสปอร์ รอยิง",
                 "analysis": null
               },
               "live_channel": null
@@ -204,14 +137,14 @@
               "time": "00:30",
               "status": null,
               "home_team": {
-                "raw": "[D1-1]กาลาตาซาราย",
-                "name": "กาลาตาซาราย",
-                "rank": "D1-1"
+                "raw": "[D1-2]เบซิคตัส เจเค",
+                "name": "เบซิคตัส เจเค",
+                "rank": "D1-2"
               },
               "away_team": {
-                "raw": "มุสสปอร์[2LB-2]",
-                "name": "มุสสปอร์",
-                "rank": "2LB-2"
+                "raw": "เอสคิเซไฮสปอร์[3-1]",
+                "name": "เอสคิเซไฮสปอร์",
+                "rank": "3-1"
               },
               "score": {
                 "text": "? - ?",
@@ -220,13 +153,13 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2 2.25 2.25 +10",
+                "raw": "3",
                 "lines": [
-                  "2 2.25 2.25 +10"
+                  "3"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด กาลาตาซาราย สบายใจ",
+                "text": "ทีเด็ด เบซิคตัส จัดให้",
                 "analysis": null
               },
               "live_channel": null
@@ -234,51 +167,20 @@
           ]
         },
         {
-          "league_name": "กรีซ คัพ (Greece Cup)",
+          "league_name": "อียิปต์ พรีเมียร์ลีก (Egyptian Premier League)",
           "matches": [
             {
-              "time": "20:00",
-              "status": null,
-              "home_team": {
-                "raw": "[D1-6]อาริส ซาโลนิก้า",
-                "name": "อาริส ซาโลนิก้า",
-                "rank": "D1-6"
-              },
-              "away_team": {
-                "raw": "นิกี โวลอส[D2-6]",
-                "name": "นิกี โวลอส",
-                "rank": "D2-6"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "2.5 2.5 -5 2.25 -10 2 -10",
-                "lines": [
-                  "2.5 2.5 -5 2.25 -10 2 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด โวลอส หยอดเบาๆ",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
               "time": "22:00",
               "status": null,
               "home_team": {
-                "raw": "[D1-5]โอเอฟไอ เครเต้",
-                "name": "โอเอฟไอ เครเต้",
-                "rank": "D1-5"
+                "raw": "[5]เอล-เอติฮัด อเล็กซานเดรีย",
+                "name": "เอล-เอติฮัด อเล็กซานเดรีย",
+                "rank": "5"
               },
               "away_team": {
-                "raw": "แอสเตราส ตริโปลิส[D1-12]",
-                "name": "แอสเตราส ตริโปลิส",
-                "rank": "D1-12"
+                "raw": "เซด เอฟซี[6]",
+                "name": "เซด เอฟซี",
+                "rank": "6"
               },
               "score": {
                 "text": "? - ?",
@@ -287,29 +189,29 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5 0.5 -5 0.25",
+                "raw": "เสมอ 0.25 -10",
                 "lines": [
-                  "0.5 0.5 -5 0.25"
+                  "เสมอ 0.25 -10"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด เครเต้ เฮในบ้าน",
+                "text": "ทีเด็ด เอล เอติฮัด ซัดกระจาย",
                 "analysis": null
               },
               "live_channel": null
             },
             {
-              "time": "22:00",
+              "time": "01:00",
               "status": null,
               "home_team": {
-                "raw": "[D1-7]เออี คิฟีเซียส",
-                "name": "เออี คิฟีเซียส",
-                "rank": "D1-7"
+                "raw": "[4]เซรามิกา",
+                "name": "เซรามิกา",
+                "rank": "4"
               },
               "away_team": {
-                "raw": "คาลามาต้า เอโอ[D1-8]",
-                "name": "คาลามาต้า เอโอ",
-                "rank": "D1-8"
+                "raw": "เอล อาห์ลี[2]",
+                "name": "เอล อาห์ลี",
+                "rank": "2"
               },
               "score": {
                 "text": "? - ?",
@@ -318,29 +220,29 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25 0.25 -10",
+                "raw": "0.75 0.75 -10",
                 "lines": [
-                  "0.25 0.25 -10"
+                  "0.75 0.75 -10"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด คาลามาต้า มาแบ่งแต้ม",
+                "text": "ทีเด็ด เซรามิกา คว้าแต้ม",
                 "analysis": null
               },
               "live_channel": null
             },
             {
-              "time": "00:00",
+              "time": "01:00",
               "status": null,
               "home_team": {
-                "raw": "[D1-4]พีเอโอเค ซาโลนิก้า",
-                "name": "พีเอโอเค ซาโลนิก้า",
-                "rank": "D1-4"
+                "raw": "[18]เปโตรเจ็ท",
+                "name": "เปโตรเจ็ท",
+                "rank": "18"
               },
               "away_team": {
-                "raw": "เออีแอล ลาริซ่า[D2-4]",
-                "name": "เออีแอล ลาริซ่า",
-                "rank": "D2-4"
+                "raw": "ฟิวเจอร์ เอฟซี[7]",
+                "name": "ฟิวเจอร์ เอฟซี",
+                "rank": "7"
               },
               "score": {
                 "text": "? - ?",
@@ -349,13 +251,13 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2.5 2.25 2.25 -10",
+                "raw": "0.25 เสมอ",
                 "lines": [
-                  "2.5 2.25 2.25 -10"
+                  "0.25 เสมอ"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด ซาโลนิก้า เดินหน้ายิง",
+                "text": "ทีเด็ด ฟิวเจอร์ ไม่รอเก้อ",
                 "analysis": null
               },
               "live_channel": null
@@ -363,20 +265,20 @@
           ]
         },
         {
-          "league_name": "โปรตุเกส ดิวิชั่น2 (Portugal Liga de Honora)",
+          "league_name": "โมร็อกโก ซุปเปอร์ลีก (Morocco Super League)",
           "matches": [
             {
               "time": "01:00",
               "status": null,
               "home_team": {
-                "raw": "[12]ปอร์ติโมเนนเซ่",
-                "name": "ปอร์ติโมเนนเซ่",
-                "rank": "12"
+                "raw": "[9]ราจา คาซ่าบารานก้า แอธเลติก",
+                "name": "ราจา คาซ่าบารานก้า แอธเลติก",
+                "rank": "9"
               },
               "away_team": {
-                "raw": "ลูซิเทเนีย[1]",
-                "name": "ลูซิเทเนีย",
-                "rank": "1"
+                "raw": "วีแดด คาซาบลานก้า[4]",
+                "name": "วีแดด คาซาบลานก้า",
+                "rank": "4"
               },
               "score": {
                 "text": "? - ?",
@@ -385,29 +287,199 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "เสมอ 0.25 -5",
+                "raw": "0.5 เสมอ",
                 "lines": [
-                  "เสมอ 0.25 -5"
+                  "0.5 เสมอ"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด ลูซิเทเนีย เคลียร์ได้",
+                "text": "ทีเด็ด คาซาบลานก้า มายิงได้",
+                "analysis": null
+              },
+              "live_channel": null
+            }
+          ]
+        },
+        {
+          "league_name": "อิหร่าน พรีเมียร์ลีก (Iran Pro League)",
+          "matches": [
+            {
+              "time": "18:30",
+              "status": null,
+              "home_team": {
+                "raw": "[8]ฟาร์ เซปาซี่",
+                "name": "ฟาร์ เซปาซี่",
+                "rank": "8"
+              },
+              "away_team": {
+                "raw": "บาดราน เอฟซี[16]",
+                "name": "บาดราน เอฟซี",
+                "rank": "16"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "1",
+                "lines": [
+                  "1"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด ฟาร์ เซปาซี่ ดีในบ้าน",
                 "analysis": null
               },
               "live_channel": null
             },
             {
-              "time": "03:15",
+              "time": "18:30",
               "status": null,
               "home_team": {
-                "raw": "[6]ซีดี ทอนเดลา",
-                "name": "ซีดี ทอนเดลา",
-                "rank": "6"
+                "raw": "[11]ซบ อฮัน",
+                "name": "ซบ อฮัน",
+                "rank": "11"
               },
               "away_team": {
-                "raw": "เอสแอล เบนฟิก้า บี[3]",
-                "name": "เอสแอล เบนฟิก้า บี",
+                "raw": "เคย์บาร์ คอร์รามาบาด[9]",
+                "name": "เคย์บาร์ คอร์รามาบาด",
+                "rank": "9"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.25",
+                "lines": [
+                  "0.25"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด ซบ อฮัน ซัลโว",
+                "analysis": null
+              },
+              "live_channel": null
+            },
+            {
+              "time": "20:00",
+              "status": null,
+              "home_team": {
+                "raw": "[13]เพย์กัน",
+                "name": "เพย์กัน",
+                "rank": "13"
+              },
+              "away_team": {
+                "raw": "เซปาฮัน[3]",
+                "name": "เซปาฮัน",
                 "rank": "3"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "1",
+                "lines": [
+                  "1"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด เซปาฮัน มั่นใจ",
+                "analysis": null
+              },
+              "live_channel": null
+            }
+          ]
+        },
+        {
+          "league_name": "อินโดนีเซีย ซูเปอร์ลีก (Indonesia Liga 1)",
+          "matches": [
+            {
+              "time": "15:30",
+              "status": null,
+              "home_team": {
+                "raw": "[10]ปูซามาเนีย บอร์เนียว เอฟซี",
+                "name": "ปูซามาเนีย บอร์เนียว เอฟซี",
+                "rank": "10"
+              },
+              "away_team": {
+                "raw": "อเรม่า มาลัง[14]",
+                "name": "อเรม่า มาลัง",
+                "rank": "14"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "1.25 1 -10",
+                "lines": [
+                  "1.25 1 -10"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด บอร์เนียว เกี่ยวชัย",
+                "analysis": null
+              },
+              "live_channel": null
+            }
+          ]
+        },
+        {
+          "league_name": "ยูเออี โปรเฟสเชแนลลีก (UAE Professional League)",
+          "matches": [
+            {
+              "time": "19:50",
+              "status": null,
+              "home_team": {
+                "raw": "[9]อัล นาเซอร์ ดูไบ",
+                "name": "อัล นาเซอร์ ดูไบ",
+                "rank": "9"
+              },
+              "away_team": {
+                "raw": "กอร์ ฟัคเค่น[10]",
+                "name": "กอร์ ฟัคเค่น",
+                "rank": "10"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "1 1 -10",
+                "lines": [
+                  "1 1 -10"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด อัล นาเซอร์ ไม่รอเก้อ",
+                "analysis": null
+              },
+              "live_channel": null
+            },
+            {
+              "time": "22:35",
+              "status": null,
+              "home_team": {
+                "raw": "[4]อัล ชาร์จาห์",
+                "name": "อัล ชาร์จาห์",
+                "rank": "4"
+              },
+              "away_team": {
+                "raw": "อัล ไอน์[5]",
+                "name": "อัล ไอน์",
+                "rank": "5"
               },
               "score": {
                 "text": "? - ?",
@@ -422,7 +494,7 @@
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด ทอนเดล่า คว้าชัย",
+                "text": "ทีเด็ด อัล ไอน์ ใส่สกอร์",
                 "analysis": null
               },
               "live_channel": null
@@ -430,86 +502,19 @@
           ]
         },
         {
-          "league_name": "สก็อตแลนด์ แชมเปี้ยนชิพ (Scotland Championship)",
+          "league_name": "ตูนิเซีย ดิวิชั่น 1 (Tunisia Ligue 1)",
           "matches": [
             {
-              "time": "02:30",
+              "time": "20:00",
               "status": null,
               "home_team": {
-                "raw": "[7]อาร์บรอท",
-                "name": "อาร์บรอท",
-                "rank": "7"
+                "raw": "[15]โอลิมปิก เด เบจา",
+                "name": "โอลิมปิก เด เบจา",
+                "rank": "15"
               },
               "away_team": {
-                "raw": "อินเวอร์เนสส์[5]",
-                "name": "อินเวอร์เนสส์",
-                "rank": "5"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.75 0.75 -5",
-                "lines": [
-                  "0.75 0.75 -5"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด อินเวอร์เนสส์ เด็ดชัย",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "02:45",
-              "status": null,
-              "home_team": {
-                "raw": "[8]อายร์ ยูไนเต็ด",
-                "name": "อายร์ ยูไนเต็ด",
-                "rank": "8"
-              },
-              "away_team": {
-                "raw": "กรีน็อค มอร์ตัน[9]",
-                "name": "กรีน็อค มอร์ตัน",
-                "rank": "9"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.75",
-                "lines": [
-                  "0.75"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด อายร์ ใส่สกอร์",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "สก็อตแลนด์ ดิวิชั่น 1 (Scotland Division1)",
-          "matches": [
-            {
-              "time": "02:45",
-              "status": null,
-              "home_team": {
-                "raw": "[1]รอสส์ เคาน์ตี้",
-                "name": "รอสส์ เคาน์ตี้",
-                "rank": "1"
-              },
-              "away_team": {
-                "raw": "มอนโทรส[6]",
-                "name": "มอนโทรส",
+                "raw": "สฟาเคซี[6]",
+                "name": "สฟาเคซี",
                 "rank": "6"
               },
               "score": {
@@ -519,44 +524,13 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2.5",
+                "raw": "0.5",
                 "lines": [
-                  "2.5"
+                  "0.5"
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด รอสส์ กอดชัย",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "02:45",
-              "status": null,
-              "home_team": {
-                "raw": "[10]อัลลัว แอทเลติค",
-                "name": "อัลลัว แอทเลติค",
-                "rank": "10"
-              },
-              "away_team": {
-                "raw": "อีสต์ ไฟฟ์[8]",
-                "name": "อีสต์ ไฟฟ์",
-                "rank": "8"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.25 0.5",
-                "lines": [
-                  "0.25 0.5"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด อีสต์ ไฟฟ์ ใส่ไม่ยั้ง",
+                "text": "ทีเด็ด สฟาเคซี มีชัย",
                 "analysis": null
               },
               "live_channel": null
@@ -564,86 +538,50 @@
           ]
         },
         {
-          "league_name": "สก็อตแลนด์ ดิวิชั่น 2 (Scotland Division 2)",
+          "league_name": "ไทยแลนด์พรีเมียร์ลีก (T1) (Thailand Premier League)",
           "matches": [
             {
-              "time": "02:45",
+              "time": "18:00",
               "status": null,
               "home_team": {
-                "raw": "[2]สแตรนแรร์",
-                "name": "สแตรนแรร์",
-                "rank": "2"
+                "raw": "[15]ปัตตานี",
+                "name": "ปัตตานี",
+                "rank": "15"
               },
               "away_team": {
-                "raw": "แอนนัน แอธเลติก[9]",
-                "name": "แอนนัน แอธเลติก",
-                "rank": "9"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1.25 1.25 -10 1.25",
-                "lines": [
-                  "1.25 1.25 -10 1.25"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด สแตรนแรร์ แน่จริง",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "02:45",
-              "status": null,
-              "home_team": {
-                "raw": "[3]เอลจิน ซิตี้",
-                "name": "เอลจิน ซิตี้",
-                "rank": "3"
-              },
-              "away_team": {
-                "raw": "ฟอร์ฟาร์ แอทเติลติก[10]",
-                "name": "ฟอร์ฟาร์ แอทเติลติก",
-                "rank": "10"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.75 1",
-                "lines": [
-                  "0.75 1"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด เอลจิน กินนิ่ม",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "แอฟริกาใต้ พรีเมียร์ลีก (South Africa Premier League)",
-          "matches": [
-            {
-              "time": "00:30",
-              "status": null,
-              "home_team": {
-                "raw": "[13]มาริทซ์เบิร์ก ยูไนเต็ด",
-                "name": "มาริทซ์เบิร์ก ยูไนเต็ด",
+                "raw": "ชลบุรี เอฟซี[13]",
+                "name": "ชลบุรี เอฟซี",
                 "rank": "13"
               },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.25 0.5 -10",
+                "lines": [
+                  "0.25 0.5 -10"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด ชลบุรี ดีกว่า",
+                "analysis": null
+              },
+              "live_channel": "AIS PLAY"
+            },
+            {
+              "time": "19:00",
+              "status": null,
+              "home_team": {
+                "raw": "[14]ลำพูน วอร์ริเออร์",
+                "name": "ลำพูน วอร์ริเออร์",
+                "rank": "14"
+              },
               "away_team": {
-                "raw": "ชิปป้า ยูไนเต็ด[9]",
-                "name": "ชิปป้า ยูไนเต็ด",
+                "raw": "ราชบุรี มิตรผล เอฟซี[9]",
+                "name": "ราชบุรี มิตรผล เอฟซี",
                 "rank": "9"
               },
               "score": {
@@ -659,933 +597,10 @@
                 ]
               },
               "tip": {
-                "text": "ทีเด็ด มาริทซ์เบิร์ก แจ้งเกิด",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "อียิปต์ พรีเมียร์ลีก (Egyptian Premier League)",
-          "matches": [
-            {
-              "time": "22:00",
-              "status": null,
-              "home_team": {
-                "raw": "[12]เอล มาสรี่",
-                "name": "เอล มาสรี่",
-                "rank": "12"
-              },
-              "away_team": {
-                "raw": "เอล กัวน่า[20]",
-                "name": "เอล กัวน่า",
-                "rank": "20"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.75 1 -10 1 -5",
-                "lines": [
-                  "0.75 1 -10 1 -5"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด เอล กัวน่า มาแบ่งแต้ม",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "01:00",
-              "status": null,
-              "home_team": {
-                "raw": "[11]สโมฮา เอสซี",
-                "name": "สโมฮา เอสซี",
-                "rank": "11"
-              },
-              "away_team": {
-                "raw": "พีระมิดส์ เอฟซี[1]",
-                "name": "พีระมิดส์ เอฟซี",
-                "rank": "1"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.75 1 -10 1 -5",
-                "lines": [
-                  "0.75 1 -10 1 -5"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด พีระมิดส์ ปิดบัญชี",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "01:00",
-              "status": null,
-              "home_team": {
-                "raw": "[3]ซามาเล็ค",
-                "name": "ซามาเล็ค",
-                "rank": "3"
-              },
-              "away_team": {
-                "raw": "ทาลา เอล เจช[16]",
-                "name": "ทาลา เอล เจช",
-                "rank": "16"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.5 0.5 -10",
-                "lines": [
-                  "0.5 0.5 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด ซามาเล็ค เด็ดชัย",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "เจแปน เอ็มเพอเร่อร์ คัพ (Emperor Cup)",
-          "matches": [
-            {
-              "time": "16:30",
-              "status": null,
-              "home_team": {
-                "raw": "[D1-2]ซานเฟรซเซ ฮิโรชิม่า",
-                "name": "ซานเฟรซเซ ฮิโรชิม่า",
-                "rank": "D1-2"
-              },
-              "away_team": {
-                "raw": "กัมบะ โอซาก้า[D1-11]",
-                "name": "กัมบะ โอซาก้า",
-                "rank": "D1-11"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.75 0.75 -10",
-                "lines": [
-                  "0.75 0.75 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด ฮิโรชิม่า ซ่าจริง",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "16:30",
-              "status": null,
-              "home_team": {
-                "raw": "[D1-4]มาชิดา เซลเวีย",
-                "name": "มาชิดา เซลเวีย",
-                "rank": "D1-4"
-              },
-              "away_team": {
-                "raw": "คาชิว่า เรย์โซล[D1-3]",
-                "name": "คาชิว่า เรย์โซล",
-                "rank": "D1-3"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "เสมอ 0.25 -5 เสมอ",
-                "lines": [
-                  "เสมอ 0.25 -5 เสมอ"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด เซลเวีย น่าเชียร์",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "17:00",
-              "status": null,
-              "home_team": {
-                "raw": "[D2-4]โยโกฮามา เอฟซี",
-                "name": "โยโกฮามา เอฟซี",
-                "rank": "D2-4"
-              },
-              "away_team": {
-                "raw": "โยโกฮาม่า เอฟ มารินอส[D1-7]",
-                "name": "โยโกฮาม่า เอฟ มารินอส",
-                "rank": "D1-7"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.25 0.25 -10",
-                "lines": [
-                  "0.25 0.25 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด มารินอส กอดชัย",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "17:00",
-              "status": null,
-              "home_team": {
-                "raw": "[D1-15]ชิมิสุ เอส-พัลส์",
-                "name": "ชิมิสุ เอส-พัลส์",
-                "rank": "D1-15"
-              },
-              "away_team": {
-                "raw": "คาชิม่า แอนท์เลอร์ส[D1-8]",
-                "name": "คาชิม่า แอนท์เลอร์ส",
-                "rank": "D1-8"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.75 0.75 -10",
-                "lines": [
-                  "0.75 0.75 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด แอนท์เลอร์ส ยิงเว่อร์",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "โมร็อกโก ซุปเปอร์ลีก (Morocco Super League)",
-          "matches": [
-            {
-              "time": "23:00",
-              "status": null,
-              "home_team": {
-                "raw": "[6]รีเนซองส์ เด เบอร์กาเน",
-                "name": "รีเนซองส์ เด เบอร์กาเน",
-                "rank": "6"
-              },
-              "away_team": {
-                "raw": "วิดาด เทมารา[11]",
-                "name": "วิดาด เทมารา",
-                "rank": "11"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1.25 1",
-                "lines": [
-                  "1.25 1"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด เบอร์กาเน เฮดังๆ",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "01:00",
-              "status": null,
-              "home_team": {
-                "raw": "[10]แมคฮาร์บ",
-                "name": "แมคฮาร์บ",
-                "rank": "10"
-              },
-              "away_team": {
-                "raw": "มาเกร็ฟ เท็ทวอน[15]",
-                "name": "มาเกร็ฟ เท็ทวอน",
-                "rank": "15"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1.25 1.5 -10 1.25",
-                "lines": [
-                  "1.25 1.5 -10 1.25"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด แม็คฮาร์บ งาบชัย",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "03:00",
-              "status": null,
-              "home_team": {
-                "raw": "[7]เฟร์ ราเบท",
-                "name": "เฟร์ ราเบท",
-                "rank": "7"
-              },
-              "away_team": {
-                "raw": "อามาล ทิซนิต[14]",
-                "name": "อามาล ทิซนิต",
-                "rank": "14"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1.5 1.5 -10",
-                "lines": [
-                  "1.5 1.5 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด เฟร์ ราเบท เด็ดในบ้าน",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "อิหร่าน พรีเมียร์ลีก (Iran Pro League)",
-          "matches": [
-            {
-              "time": "18:30",
-              "status": null,
-              "home_team": {
-                "raw": "[18]เมซ ชาห์ร์ อี บาบัก",
-                "name": "เมซ ชาห์ร์ อี บาบัก",
-                "rank": "18"
-              },
-              "away_team": {
-                "raw": "เอสเตกัล คูซสถาน[14]",
-                "name": "เอสเตกัล คูซสถาน",
-                "rank": "14"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.25",
-                "lines": [
-                  "0.25"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด เอสเตกัล มั่นใจ",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "18:45",
-              "status": null,
-              "home_team": {
-                "raw": "[17]มาลาวัน",
-                "name": "มาลาวัน",
-                "rank": "17"
-              },
-              "away_team": {
-                "raw": "เอสเตกฮลัล[2]",
-                "name": "เอสเตกฮลัล",
-                "rank": "2"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1",
-                "lines": [
-                  "1"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด เอสเตกฮลัล ยิงสนั่น",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "20:30",
-              "status": null,
-              "home_team": {
-                "raw": "[6]อลูมิเนียม อารัก เอฟซี",
-                "name": "อลูมิเนียม อารัก เอฟซี",
-                "rank": "6"
-              },
-              "away_team": {
-                "raw": "แทรคเตอร์ ซาซี่ ทาบริซ[4]",
-                "name": "แทรคเตอร์ ซาซี่ ทาบริซ",
-                "rank": "4"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.25",
-                "lines": [
-                  "0.25"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด ทาบริซ พิชิตชัย",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "อินโดนีเซีย ซูเปอร์ลีก (Indonesia Liga 1)",
-          "matches": [
-            {
-              "time": "15:30",
-              "status": null,
-              "home_team": {
-                "raw": "[7]มาดูร่า ยูไนเต็ด",
-                "name": "มาดูร่า ยูไนเต็ด",
-                "rank": "7"
-              },
-              "away_team": {
-                "raw": "เปอร์ซิต้า ตันเกอรัง[3]",
-                "name": "เปอร์ซิต้า ตันเกอรัง",
-                "rank": "3"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.25 เสมอ 0.25 -5",
-                "lines": [
-                  "0.25 เสมอ 0.25 -5"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด ตันเกอรัง ยิงฝัง",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "19:00",
-              "status": null,
-              "home_team": {
-                "raw": "[4]เปอร์ซิบ บันดุง",
-                "name": "เปอร์ซิบ บันดุง",
-                "rank": "4"
-              },
-              "away_team": {
-                "raw": "บายังการา ซูราบายา ยูไนเต็ด[9]",
-                "name": "บายังการา ซูราบายา ยูไนเต็ด",
-                "rank": "9"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1 1.25 -10",
-                "lines": [
-                  "1 1.25 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด บันดุง พุ่งเข้าวิน",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "ยูเออี โปรเฟสเชแนลลีก (UAE Professional League)",
-          "matches": [
-            {
-              "time": "19:50",
-              "status": null,
-              "home_team": {
-                "raw": "[8]อิตติฮัต คาลบา",
-                "name": "อิตติฮัต คาลบา",
-                "rank": "8"
-              },
-              "away_team": {
-                "raw": "บานนี่ ยาส[13]",
-                "name": "บานนี่ ยาส",
-                "rank": "13"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.25 0.25 -10",
-                "lines": [
-                  "0.25 0.25 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด อิตติฮัด ซัดชัย",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "19:50",
-              "status": null,
-              "home_team": {
-                "raw": "[14]ฮัทต้า คลับ",
-                "name": "ฮัทต้า คลับ",
-                "rank": "14"
-              },
-              "away_team": {
-                "raw": "ดูไบ ยูไนเต็ด[12]",
-                "name": "ดูไบ ยูไนเต็ด",
-                "rank": "12"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.25 0.25 -10",
-                "lines": [
-                  "0.25 0.25 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด ฮัทต้า น่ารอง",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "22:35",
-              "status": null,
-              "home_team": {
-                "raw": "[6]อัจมาน",
-                "name": "อัจมาน",
-                "rank": "6"
-              },
-              "away_team": {
-                "raw": "อัล วาเซิ่ล[2]",
-                "name": "อัล วาเซิ่ล",
-                "rank": "2"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1 1 -5 1 +10",
-                "lines": [
-                  "1 1 -5 1 +10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด อัล วาเซิล ยิงเบิ้ล",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "มาเลเซีย ซุปเปอร์ลีก (Malaysia Super League)",
-          "matches": [
-            {
-              "time": "19:15",
-              "status": null,
-              "home_team": {
-                "raw": "[2]ยะโฮร์ ดารุล ทักซิม",
-                "name": "ยะโฮร์ ดารุล ทักซิม",
-                "rank": "2"
-              },
-              "away_team": {
-                "raw": "เซลังกอร์ พีบี[1]",
-                "name": "เซลังกอร์ พีบี",
-                "rank": "1"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "2 1.75",
-                "lines": [
-                  "2 1.75"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด ยะโฮร์ ดารุล ยิงพรุน",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "20:00",
-              "status": null,
-              "home_team": {
-                "raw": "[5]ตรังกานู",
-                "name": "ตรังกานู",
-                "rank": "5"
-              },
-              "away_team": {
-                "raw": "กูชิง เอฟเค[4]",
-                "name": "กูชิง เอฟเค",
-                "rank": "4"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.5 0.5 -10",
-                "lines": [
-                  "0.5 0.5 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด กูชิง ยิงสบาย",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "ตูนิเซีย ดิวิชั่น 1 (Tunisia Ligue 1)",
-          "matches": [
-            {
-              "time": "20:00",
-              "status": null,
-              "home_team": {
-                "raw": "[11]เอ.เอส. มาร์ซ่า",
-                "name": "เอ.เอส. มาร์ซ่า",
-                "rank": "11"
-              },
-              "away_team": {
-                "raw": "คลับ แอฟริเคน[6]",
-                "name": "คลับ แอฟริเคน",
-                "rank": "6"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.25 0.25 -10",
-                "lines": [
-                  "0.25 0.25 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด แอฟริเคน เด่นจริง",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "กระชับมิตรสโมสร (Club Friendly)",
-          "matches": [
-            {
-              "time": "01:30",
-              "status": null,
-              "home_team": {
-                "raw": "[D3-1]โบตาโฟโก้ พีบี",
-                "name": "โบตาโฟโก้ พีบี",
-                "rank": "D3-1"
-              },
-              "away_team": {
-                "raw": "ควินโญ่ เอฟซี[CP-3]",
-                "name": "ควินโญ่ เอฟซี",
-                "rank": "CP-3"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1",
-                "lines": [
-                  "1"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด โบตาโฟโก้ ยิงโชว์",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "04:00",
-              "status": null,
-              "home_team": {
-                "raw": "[D1A-13]แอตเล็ตติโก ซาน หลุยส์",
-                "name": "แอตเล็ตติโก ซาน หลุยส์",
-                "rank": "D1A-13"
-              },
-              "away_team": {
-                "raw": "แทมปิโก มาเดโร[Lig2A-14]",
-                "name": "แทมปิโก มาเดโร",
-                "rank": "Lig2A-14"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1",
-                "lines": [
-                  "1"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด ซาน หลุยส์ ลุยแหลก",
-                "analysis": null
-              },
-              "live_channel": null
-            },
-            {
-              "time": "08:00",
-              "status": null,
-              "home_team": {
-                "raw": "[Lig2A-6]เวนาโดส เอฟซี",
-                "name": "เวนาโดส เอฟซี",
-                "rank": "Lig2A-6"
-              },
-              "away_team": {
-                "raw": "คลับ อเมริกา[D1A-2]",
-                "name": "คลับ อเมริกา",
-                "rank": "D1A-2"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.75",
-                "lines": [
-                  "0.75"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด คลับ อเมริกา มาถล่ม",
-                "analysis": null
-              },
-              "live_channel": null
-            }
-          ]
-        },
-        {
-          "league_name": "ไทยแลนด์พรีเมียร์ลีก (T1) (Thailand Premier League)",
-          "matches": [
-            {
-              "time": "18:00",
-              "status": null,
-              "home_team": {
-                "raw": "[16]ราษีไศล ยูไนเต็ด",
-                "name": "ราษีไศล ยูไนเต็ด",
-                "rank": "16"
-              },
-              "away_team": {
-                "raw": "ประจวบคีรีขันธ์ เอฟซี[1]",
-                "name": "ประจวบคีรีขันธ์ เอฟซี",
-                "rank": "1"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1 1.25 -10 1.25 -5",
-                "lines": [
-                  "1 1.25 -10 1.25 -5"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด ประจวบ บวกชัย",
+                "text": "ทีเด็ด ราชบุรี มาขยี้",
                 "analysis": null
               },
               "live_channel": "AIS PLAY"
-            },
-            {
-              "time": "18:30",
-              "status": null,
-              "home_team": {
-                "raw": "[12]สุโขทัย เอฟซี",
-                "name": "สุโขทัย เอฟซี",
-                "rank": "12"
-              },
-              "away_team": {
-                "raw": "บีจี ปทุม ยูไนเต็ด[10]",
-                "name": "บีจี ปทุม ยูไนเต็ด",
-                "rank": "10"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "0.5 0.25",
-                "lines": [
-                  "0.5 0.25"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด ปทุม ซุ่มยิง",
-                "analysis": null
-              },
-              "live_channel": "AIS PLAY"
-            },
-            {
-              "time": "19:00",
-              "status": null,
-              "home_team": {
-                "raw": "[11]อุทัยธานี ฟอเรสท์",
-                "name": "อุทัยธานี ฟอเรสท์",
-                "rank": "11"
-              },
-              "away_team": {
-                "raw": "บุรีรัมย์ ยูไนเต็ด[2]",
-                "name": "บุรีรัมย์ ยูไนเต็ด",
-                "rank": "2"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "1.25 1.25 -10",
-                "lines": [
-                  "1.25 1.25 -10"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด บุรีรัมย์ ย้ำชัย",
-                "analysis": null
-              },
-              "live_channel": "AIS PLAY"
-            }
-          ]
-        },
-        {
-          "league_name": "ซาอุดิอาระเบีย ซูเปอร์คัพ (Saudi Arabia Super Cup 2026) แข่งที่ฮ่องกง",
-          "matches": [
-            {
-              "time": "23:00",
-              "status": null,
-              "home_team": {
-                "raw": "[SPL-4]อัล อาห์ลี",
-                "name": "อัล อาห์ลี",
-                "rank": "SPL-4"
-              },
-              "away_team": {
-                "raw": "อันนัศร์[SPL-2]",
-                "name": "อันนัศร์",
-                "rank": "SPL-2"
-              },
-              "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
-              },
-              "odds": {
-                "raw": "เสมอ 0.25 0.25 -5",
-                "lines": [
-                  "เสมอ 0.25 0.25 -5"
-                ]
-              },
-              "tip": {
-                "text": "ทีเด็ด อันนัศร์ ซัดสบาย",
-                "analysis": null
-              },
-              "live_channel": null
             }
           ]
         }
@@ -1593,8 +608,8 @@
     }
   ],
   "total_dates": 1,
-  "total_leagues": 19,
-  "total_matches": 48,
+  "total_leagues": 8,
+  "total_matches": 18,
   "total_analysis_links": 0,
   "total_analysis_embedded": 0
 }
