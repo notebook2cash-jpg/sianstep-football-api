@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-24T12:30:33.883Z",
+  "scraped_at": "2026-12-24T14:00:52.332Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -11,7 +11,7 @@
           "matches": [
             {
               "time": "17:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[D1-17]กาเซียนเท็ป บี.บี.",
                 "name": "กาเซียนเท็ป บี.บี.",
@@ -23,8 +23,8 @@
                 "rank": "3-5"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
+                "text": "5 - 0",
+                "home": 5,
                 "away": 0,
                 "is_known": true
               },
@@ -54,10 +54,10 @@
                 "rank": "D1-5"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 3",
+                "home": 1,
+                "away": 3,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.75",
@@ -317,10 +317,10 @@
                 "rank": "16"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "1",
@@ -348,10 +348,10 @@
                 "rank": "9"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.25 -5",
@@ -402,8 +402,8 @@
           "league_name": "อินโดนีเซีย ซูเปอร์ลีก (Indonesia Liga 1)",
           "matches": [
             {
-              "time": "15:30",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[10]ปูซามาเนีย บอร์เนียว เอฟซี",
                 "name": "ปูซามาเนีย บอร์เนียว เอฟซี",
@@ -415,8 +415,8 @@
                 "rank": "14"
               },
               "score": {
-                "text": "3 - 0",
-                "home": 3,
+                "text": "4 - 0",
+                "home": 4,
                 "away": 0,
                 "is_known": true
               },
@@ -554,10 +554,10 @@
                 "rank": "13"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 1",
+                "home": 0,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.25 0.5 -10",
@@ -585,10 +585,10 @@
                 "rank": "9"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.5 -10",
