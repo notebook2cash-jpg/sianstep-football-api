@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-26T01:00:36.315Z",
+  "scraped_at": "2026-12-26T05:00:39.068Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -3121,9 +3121,9 @@
               "time": "03:00",
               "status": null,
               "home_team": {
-                "raw": "[1]โคเดม เมคเนส",
+                "raw": "[2]โคเดม เมคเนส",
                 "name": "โคเดม เมคเนส",
-                "rank": "1"
+                "rank": "2"
               },
               "away_team": {
                 "raw": "แมคฮาร์บ[8]",
@@ -3670,7 +3670,7 @@
               "live_channel": null
             },
             {
-              "time": "22:00",
+              "time": "22:30",
               "status": null,
               "home_team": {
                 "raw": "[D1-4]มัคคาบี้ ไฮฟา",
@@ -3701,7 +3701,7 @@
               "live_channel": null
             },
             {
-              "time": "00:00",
+              "time": "01:00",
               "status": null,
               "home_team": {
                 "raw": "[D1-5]เบต้าเยรูซาเล็ม",
