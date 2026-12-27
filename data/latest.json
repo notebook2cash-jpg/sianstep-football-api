@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-27T12:30:30.677Z",
+  "scraped_at": "2026-12-27T14:00:38.880Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -1234,9 +1234,9 @@
                 "rank": "6"
               },
               "score": {
-                "text": "0 - 0",
+                "text": "0 - 1",
                 "home": 0,
-                "away": 0,
+                "away": 1,
                 "is_known": true
               },
               "odds": {
@@ -1461,8 +1461,8 @@
                 "rank": "12"
               },
               "score": {
-                "text": "0 - 0",
-                "home": 0,
+                "text": "1 - 0",
+                "home": 1,
                 "away": 0,
                 "is_known": true
               },
@@ -1559,8 +1559,8 @@
                 "rank": "7"
               },
               "score": {
-                "text": "1 - 0",
-                "home": 1,
+                "text": "2 - 0",
+                "home": 2,
                 "away": 0,
                 "is_known": true
               },
