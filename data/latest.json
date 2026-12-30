@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-30T11:00:44.107Z",
+  "scraped_at": "2026-12-30T12:30:39.704Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -29,9 +29,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75 1",
+                "raw": "0.75 1 1 -10",
                 "lines": [
-                  "0.75 1"
+                  "0.75 1 1 -10"
                 ]
               },
               "tip": {
@@ -81,9 +81,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75 1 -10",
+                "raw": "0.75 1 -10 1 -5",
                 "lines": [
-                  "0.75 1 -10"
+                  "0.75 1 -10 1 -5"
                 ]
               },
               "tip": {
@@ -136,9 +136,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 0.5 -5",
                 "lines": [
-                  "0.25"
+                  "0.25 0.5 -5"
                 ]
               },
               "tip": {
@@ -403,9 +403,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25 เสมอ",
+                "raw": "0.25 เสมอ - -10",
                 "lines": [
-                  "0.25 เสมอ"
+                  "0.25 เสมอ - -10"
                 ]
               },
               "tip": {
@@ -439,9 +439,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "2.25",
+                "raw": "2.25 2.5 -10",
                 "lines": [
-                  "2.25"
+                  "2.25 2.5 -10"
                 ]
               },
               "tip": {
@@ -563,9 +563,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25 0.25 -10",
+                "raw": "0.25 0.25 -10 0.25 -5",
                 "lines": [
-                  "0.25 0.25 -10"
+                  "0.25 0.25 -10 0.25 -5"
                 ]
               },
               "tip": {
@@ -594,9 +594,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1 0.75 -10",
+                "raw": "1 0.75 -10 0.75 -5",
                 "lines": [
-                  "1 0.75 -10"
+                  "1 0.75 -10 0.75 -5"
                 ]
               },
               "tip": {
@@ -697,9 +697,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.25 1.25 -5",
+                "raw": "1.25 1.25 -5 1 +10",
                 "lines": [
-                  "1.25 1.25 -5"
+                  "1.25 1.25 -5 1 +10"
                 ]
               },
               "tip": {
@@ -844,7 +844,7 @@
           "matches": [
             {
               "time": "15:40",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[6]บริสแบน โรว์",
                 "name": "บริสแบน โรว์",
@@ -856,10 +856,10 @@
                 "rank": "9"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 3",
+                "home": 1,
+                "away": 3,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.5 0.5 -10 0.5",
@@ -879,8 +879,8 @@
           "league_name": "กระชับมิตร ยู20 (INTERNATIONAL FRIENDLY U-20)",
           "matches": [
             {
-              "time": "15:30",
-              "status": null,
+              "time": "16:00",
+              "status": "FT",
               "home_team": {
                 "raw": "จอร์แดน(ยู 20)",
                 "name": "จอร์แดน(ยู 20)",
@@ -892,10 +892,10 @@
                 "rank": null
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 1",
+                "home": 1,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75 1 -5",
@@ -934,9 +934,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 0.25 -5",
                 "lines": [
-                  "0.25"
+                  "0.25 0.25 -5"
                 ]
               },
               "tip": {
@@ -996,9 +996,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.75",
+                "raw": "0.75 0.5 -5",
                 "lines": [
-                  "0.75"
+                  "0.75 0.5 -5"
                 ]
               },
               "tip": {
@@ -1027,9 +1027,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 0.25 -10",
                 "lines": [
-                  "0.25"
+                  "0.25 0.25 -10"
                 ]
               },
               "tip": {
@@ -1192,9 +1192,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1.5 1.25 -5",
+                "raw": "1.5 1.25 -5 1.25 -10",
                 "lines": [
-                  "1.5 1.25 -5"
+                  "1.5 1.25 -5 1.25 -10"
                 ]
               },
               "tip": {
@@ -1356,10 +1356,10 @@
                 "rank": "10"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "1.5 1.5 -5",
@@ -1387,15 +1387,15 @@
                 "rank": "6"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "0.25 0.5 -5",
+                "raw": "0.25 0.5 -5 0.25",
                 "lines": [
-                  "0.25 0.5 -5"
+                  "0.25 0.5 -5 0.25"
                 ]
               },
               "tip": {
@@ -1411,7 +1411,7 @@
           "matches": [
             {
               "time": "15:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[L3C-7]พระนครศรีอยุธยา",
                 "name": "พระนครศรีอยุธยา",
@@ -1423,10 +1423,10 @@
                 "rank": "PR-3"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "2.25",
