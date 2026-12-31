@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-31T11:00:34.181Z",
+  "scraped_at": "2026-12-31T14:00:40.080Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -23,10 +23,10 @@
                 "rank": "16"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "4 - 1",
+                "home": 4,
+                "away": 1,
+                "is_known": true
               },
               "odds": {
                 "raw": "4.75",
@@ -54,15 +54,15 @@
                 "rank": "6"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 0",
+                "home": 2,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "0.5 0.5 -10",
+                "raw": "0.5 0.5 -10 0.5",
                 "lines": [
-                  "0.5 0.5 -10"
+                  "0.5 0.5 -10 0.5"
                 ]
               },
               "tip": {
@@ -85,15 +85,15 @@
                 "rank": "3"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 2",
+                "home": 0,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
-                "raw": "0.75 0.5",
+                "raw": "0.75 0.5 0.75 -10",
                 "lines": [
-                  "0.75 0.5"
+                  "0.75 0.5 0.75 -10"
                 ]
               },
               "tip": {
@@ -140,7 +140,7 @@
           "matches": [
             {
               "time": "18:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[D2-14]เอฟซี เฟลเกยราส",
                 "name": "เอฟซี เฟลเกยราส",
@@ -152,15 +152,15 @@
                 "rank": "D1-14"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 0",
+                "home": 2,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "0.25 0.25 -10",
+                "raw": "0.25 0.25 -10 0.25 -5",
                 "lines": [
-                  "0.25 0.25 -10"
+                  "0.25 0.25 -10 0.25 -5"
                 ]
               },
               "tip": {
@@ -175,8 +175,8 @@
           "league_name": "ออสเตรเลีย เอ ลีก (Australia A League 2026-2027)",
           "matches": [
             {
-              "time": "15:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[10]เซ็นทรัล โคสต์ มาริเนิร์ส",
                 "name": "เซ็นทรัล โคสต์ มาริเนิร์ส",
@@ -188,10 +188,10 @@
                 "rank": "5"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "2 - 5",
+                "home": 2,
+                "away": 5,
+                "is_known": true
               },
               "odds": {
                 "raw": "0.75",
@@ -212,7 +212,7 @@
           "matches": [
             {
               "time": "19:00",
-              "status": null,
+              "status": "FT",
               "home_team": {
                 "raw": "อิรัก (ยู20)",
                 "name": "อิรัก (ยู20)",
@@ -224,10 +224,10 @@
                 "rank": null
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
                 "raw": "เสมอ",
@@ -247,8 +247,8 @@
           "league_name": "จอร์แดน พรีเมียร์ลีก (Jordan Premier League)",
           "matches": [
             {
-              "time": "19:00",
-              "status": null,
+              "time": null,
+              "status": "FT",
               "home_team": {
                 "raw": "[10]โดกรา เอฟซี",
                 "name": "โดกรา เอฟซี",
@@ -260,15 +260,15 @@
                 "rank": "2"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 2",
+                "home": 1,
+                "away": 2,
+                "is_known": true
               },
               "odds": {
-                "raw": "0.5 0.75 -10",
+                "raw": "0.5 0.75 -10 0.75",
                 "lines": [
-                  "0.5 0.75 -10"
+                  "0.5 0.75 -10 0.75"
                 ]
               },
               "tip": {
@@ -284,7 +284,7 @@
           "matches": [
             {
               "time": "20:10",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[9]อัล อิตติฟาค",
                 "name": "อัล อิตติฟาค",
@@ -296,15 +296,15 @@
                 "rank": "12"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "1 - 0",
+                "home": 1,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "0.5 0.5 -10 0.5",
+                "raw": "0.5 0.5 -10 0.5 0.5 -10",
                 "lines": [
-                  "0.5 0.5 -10 0.5"
+                  "0.5 0.5 -10 0.5 0.5 -10"
                 ]
               },
               "tip": {
@@ -333,9 +333,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5 0.5 -5 0.5 -10",
+                "raw": "0.5 0.5 -5 0.5 -10 0.25",
                 "lines": [
-                  "0.5 0.5 -5 0.5 -10"
+                  "0.5 0.5 -5 0.5 -10 0.25"
                 ]
               },
               "tip": {
@@ -480,7 +480,7 @@
           "matches": [
             {
               "time": "20:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[D1-1]พีระมิดส์ เอฟซี",
                 "name": "พีระมิดส์ เอฟซี",
@@ -492,15 +492,15 @@
                 "rank": "D1-11"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "1 1.25 1.25 -5",
+                "raw": "1 1.25 1.25 -5 1.25 -10",
                 "lines": [
-                  "1 1.25 1.25 -5"
+                  "1 1.25 1.25 -5 1.25 -10"
                 ]
               },
               "tip": {
@@ -511,7 +511,7 @@
             },
             {
               "time": "20:00",
-              "status": null,
+              "status": "HT",
               "home_team": {
                 "raw": "[D1-3]ซามาเล็ค",
                 "name": "ซามาเล็ค",
@@ -523,15 +523,15 @@
                 "rank": "D1-8"
               },
               "score": {
-                "text": "? - ?",
-                "home": null,
-                "away": null,
-                "is_known": false
+                "text": "0 - 0",
+                "home": 0,
+                "away": 0,
+                "is_known": true
               },
               "odds": {
-                "raw": "0.75 0.5",
+                "raw": "0.75 0.5 0.75 -5",
                 "lines": [
-                  "0.75 0.5"
+                  "0.75 0.5 0.75 -5"
                 ]
               },
               "tip": {
