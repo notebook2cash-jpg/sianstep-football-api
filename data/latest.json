@@ -1,6 +1,6 @@
 {
   "source": "https://sianstep.com/program_football/",
-  "scraped_at": "2026-12-31T01:00:38.091Z",
+  "scraped_at": "2026-12-31T05:00:37.713Z",
   "timezone": "Asia/Bangkok",
   "dates": [
     {
@@ -60,13 +60,44 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.5 -10",
                 "lines": [
-                  "0.5"
+                  "0.5 0.5 -10"
                 ]
               },
               "tip": {
                 "text": "ทีเด็ด แบรี่ มีแต้ม",
+                "analysis": null
+              },
+              "live_channel": null
+            },
+            {
+              "time": "19:30",
+              "status": null,
+              "home_team": {
+                "raw": "[8]แอร์บัส ยูเค บรอจตัน",
+                "name": "แอร์บัส ยูเค บรอจตัน",
+                "rank": "8"
+              },
+              "away_team": {
+                "raw": "คอนนาห์ คิวเอ็นโนแมดส์ เอฟซี[3]",
+                "name": "คอนนาห์ คิวเอ็นโนแมดส์ เอฟซี",
+                "rank": "3"
+              },
+              "score": {
+                "text": "? - ?",
+                "home": null,
+                "away": null,
+                "is_known": false
+              },
+              "odds": {
+                "raw": "0.75 0.5",
+                "lines": [
+                  "0.75 0.5"
+                ]
+              },
+              "tip": {
+                "text": "ทีเด็ด คอนนาห์ มาเก็บชัย",
                 "analysis": null
               },
               "live_channel": null
@@ -91,9 +122,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25 0.25 -10",
+                "raw": "0.25 0.25 -10 เสมอ",
                 "lines": [
-                  "0.25 0.25 -10"
+                  "0.25 0.25 -10 เสมอ"
                 ]
               },
               "tip": {
@@ -127,9 +158,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.25",
+                "raw": "0.25 0.25 -10",
                 "lines": [
-                  "0.25"
+                  "0.25 0.25 -10"
                 ]
               },
               "tip": {
@@ -235,9 +266,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5",
+                "raw": "0.5 0.75 -10",
                 "lines": [
-                  "0.5"
+                  "0.5 0.75 -10"
                 ]
               },
               "tip": {
@@ -271,9 +302,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5 0.5 -10",
+                "raw": "0.5 0.5 -10 0.5",
                 "lines": [
-                  "0.5 0.5 -10"
+                  "0.5 0.5 -10 0.5"
                 ]
               },
               "tip": {
@@ -302,9 +333,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "0.5 0.5 -5",
+                "raw": "0.5 0.5 -5 0.5 -10",
                 "lines": [
-                  "0.5 0.5 -5"
+                  "0.5 0.5 -5 0.5 -10"
                 ]
               },
               "tip": {
@@ -322,9 +353,9 @@
                 "rank": "5"
               },
               "away_team": {
-                "raw": "อัล ทาวอน[17]",
+                "raw": "อัล ทาวอน[16]",
                 "name": "อัล ทาวอน",
-                "rank": "17"
+                "rank": "16"
               },
               "score": {
                 "text": "? - ?",
@@ -456,9 +487,9 @@
                 "rank": "D1-1"
               },
               "away_team": {
-                "raw": "เอ็นบีอี เอสซี[D1-8]",
+                "raw": "เอ็นบีอี เอสซี[D1-11]",
                 "name": "เอ็นบีอี เอสซี",
-                "rank": "D1-8"
+                "rank": "D1-11"
               },
               "score": {
                 "text": "? - ?",
@@ -467,9 +498,9 @@
                 "is_known": false
               },
               "odds": {
-                "raw": "1 1.25",
+                "raw": "1 1.25 1.25 -5",
                 "lines": [
-                  "1 1.25"
+                  "1 1.25 1.25 -5"
                 ]
               },
               "tip": {
@@ -516,7 +547,7 @@
   ],
   "total_dates": 1,
   "total_leagues": 8,
-  "total_matches": 15,
+  "total_matches": 16,
   "total_analysis_links": 0,
   "total_analysis_embedded": 0
 }
